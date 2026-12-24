@@ -178,7 +178,7 @@ export const countriesEn: CountryPageData[] = [
         ],
       },
     ],
-    regulatory: "Samotsvet prepares the evidence: we strengthen the profile, check facts against primary sources, assemble the petition exhibits and keep referees and deadlines on track. The category, the petition strategy and the filing are led by our partner, an attorney with a current US licence.",
+    regulatory: "Samotsvet assembles the case under an attorney's direction: evidence, draft documents and exhibits, referees and deadlines. Our partner, an attorney with a current US licence, reviews the category, the strategy and the full package before filing and is responsible for the legal work.",
     processing: {
       title: "Route-specific processing times",
       headers: ["Route", "Premium processing", "Standard processing"],
