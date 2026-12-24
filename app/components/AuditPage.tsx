@@ -29,6 +29,25 @@ const copy = {
       ["Созвон на 45 минут", "Никита Самоцветов разбирает вывод и отвечает на вопросы."],
       ["Зачет стоимости", "Сумма аудита засчитывается в полное сопровождение."],
     ],
+    sampleEyebrow: "Пример записки",
+    sampleTitle: "Так выглядит вывод",
+    sampleIntro: "Возьмите эту таблицу и заполните ее по своим документам. Пустые клетки покажут, что доделать до подачи.",
+    sampleTag: "Пример условный",
+    sampleCase: "Тимлид продуктовой компании, маршрут Exceptional Talent",
+    sampleVerdict: "Усилить. Подавать через три месяца",
+    sampleRiskLabel: "Главный риск: ",
+    sampleRisk: "работу кандидата высоко оценил работодатель, признания от отрасли в документах почти нет.",
+    sampleHeaders: ["Документ", "Что подтверждает", "Чего не хватает", "Что сделать"],
+    sampleRows: [
+      ["Схема платежного контура и график простоев", "Личный вклад в продукт", "Дата решения и автор схемы", "Дополнить: самый сильный документ в комплекте"],
+      ["Доклад, 450 человек в зале", "Признание в отрасли", "Как отбирали доклады и почему позвали именно его", "Запросить письмо организатора"],
+      ["Письмо директора", "Должность и задачи", "Примеры личных решений и результат", "Попросить автора описать два эпизода своими словами"],
+      ["Премия компании", "Оценку внутри компании", "Внешнее жюри и личный отбор", "Убрать из комплекта"],
+    ],
+    samplePlans: [
+      ["За две недели", "Письмо организатора, дата и авторство схемы, CV без расхождений с письмами."],
+      ["За три месяца", "Выступление или открытый инструмент вне компании и отклик тех, кто им пользуется."],
+    ],
     questionsEyebrow: "Метод проверки",
     questionsTitle: "Семь вопросов к каждому документу",
     questionsIntro: "По этим вопросам видно, что документ доказывает о самом заявителе. Проверьте по ним свой комплект до обращения.",
@@ -82,6 +101,25 @@ const copy = {
       ["A removal list", "Material that weakens the bundle and is better left out."],
       ["A 45-minute call", "Nikita Samotsvetov explains the conclusion and answers questions."],
       ["Credit towards full support", "The audit fee is deducted from the full-support fee."],
+    ],
+    sampleEyebrow: "Sample note",
+    sampleTitle: "What the conclusion looks like",
+    sampleIntro: "Copy this table and fill it in for your own documents. The empty cells show what to finish before filing.",
+    sampleTag: "Illustrative example",
+    sampleCase: "Team lead at a product-led company, Exceptional Talent route",
+    sampleVerdict: "Strengthen. File in three months",
+    sampleRiskLabel: "Main risk: ",
+    sampleRisk: "the employer rates the work highly, while the bundle shows almost no recognition from the wider sector.",
+    sampleHeaders: ["Document", "What it supports", "What is missing", "What to do"],
+    sampleRows: [
+      ["Payment architecture diagram and downtime chart", "Personal contribution to the product", "Date of the decision and author of the diagram", "Complete it: the strongest document in the bundle"],
+      ["Talk with 450 people in the room", "Recognition in the sector", "How talks were selected and why this speaker was invited", "Request a letter from the organiser"],
+      ["Letter from the director", "Job title and duties", "Examples of personal decisions and their results", "Ask the author to describe two episodes in their own words"],
+      ["Company award", "Recognition inside the company", "An external jury and individual selection", "Remove from the bundle"],
+    ],
+    samplePlans: [
+      ["Within two weeks", "Organiser letter, date and authorship of the diagram, a CV that matches the letters."],
+      ["Within three months", "A talk or an open tool outside the company, with a response from the people who use it."],
     ],
     questionsEyebrow: "Review method",
     questionsTitle: "Seven questions for every document",
@@ -138,6 +176,14 @@ export function AuditPage({ locale = "ru" }: { locale?: Locale }) {
     <main>
       <section className="inner-hero section-shell criteria-hero"><div><p className="eyebrow">{text.eyebrow}</p><h1>{text.title}</h1></div><div><p>{text.intro}</p><strong className="criteria-reviewed">{text.badge}</strong></div></section>
       <section className="section-shell criteria-section"><h2>{text.resultTitle}</h2><div className="criteria-docs">{text.results.map(([title, body], index) => <article key={title}><span>{String(index + 1).padStart(2, "0")}</span><div><h3>{title}</h3><p>{body}</p></div></article>)}</div></section>
+      <section className="section-shell criteria-section audit-sample"><div className="section-heading"><div><p className="eyebrow">{text.sampleEyebrow}</p><h2>{text.sampleTitle}</h2></div><p>{text.sampleIntro}</p></div>
+        <article className="audit-sheet">
+          <div className="audit-sheet-head"><div><p>{text.sampleCase}</p><h3>{text.sampleVerdict}</h3></div><span>{text.sampleTag}</span></div>
+          <p className="audit-sheet-risk"><strong>{text.sampleRiskLabel}</strong>{text.sampleRisk}</p>
+          <table className="audit-sheet-table"><thead><tr>{text.sampleHeaders.map((header) => <th key={header} scope="col">{header}</th>)}</tr></thead><tbody>{text.sampleRows.map((row) => <tr key={row[0]}>{row.map((cell, index) => <td key={cell} data-label={text.sampleHeaders[index]}>{cell}</td>)}</tr>)}</tbody></table>
+          <div className="audit-sheet-plans">{text.samplePlans.map(([title, body]) => <div key={title}><h4>{title}</h4><p>{body}</p></div>)}</div>
+        </article>
+      </section>
       <section className="criteria-band"><div className="section-shell criteria-section"><div className="section-heading"><div><p className="eyebrow eyebrow-light">{text.questionsEyebrow}</p><h2>{text.questionsTitle}</h2></div><p>{text.questionsIntro}</p></div><div className="legal-table-wrap"><table className="legal-table criteria-table audit-table"><thead><tr>{text.questionsHeaders.map((header) => <th key={header}>{header}</th>)}</tr></thead><tbody>{documentQuestions[locale].map(([question, weakness]) => <tr key={question}><td>{question}</td><td>{weakness}</td></tr>)}</tbody></table></div></div></section>
       <section className="section-shell criteria-section"><h2>{text.statsTitle}</h2><div className="criteria-start-grid audit-stats">{text.stats.map(([value, body]) => <article key={value}><strong>{value}</strong><p>{body}</p></article>)}</div><p className="audit-note">{text.statsNote}</p></section>
       <section className="section-shell criteria-section audit-fit"><h2>{text.fitTitle}</h2><div className="criteria-start-grid">{text.fit.map(([title, body]) => <article key={title}><h3>{title}</h3><p>{body}</p></article>)}</div></section>
