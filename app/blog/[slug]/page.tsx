@@ -64,6 +64,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                 <h2>{section.title}</h2>
                 {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
                 {section.points && <ul>{section.points.map((point) => <li key={point}>{point}</li>)}</ul>}
+                {section.pairs && <dl className="article-pairs">{section.pairs.map((pair) => <div key={pair.title}><dt>{pair.title}</dt><dd>{pair.text}</dd></div>)}</dl>}
               </section>
             ))}
             {article.sources && article.sources.length > 0 && (

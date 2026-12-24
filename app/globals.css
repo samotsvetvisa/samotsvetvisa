@@ -4,6 +4,7 @@
   --navy: #10243e;
   --navy-facet: #263b56;
   --gold: #c99a3d;
+  --gold-dark: #8a621c;
   --ivory: #f6f1e7;
   --paper: #fffdf9;
   --grey: #5a6675;
@@ -416,7 +417,15 @@ button, input, textarea, select { font: inherit; }
 .article-body section { margin-bottom: 64px; }
 .article-body h2 { margin: 0 0 22px; font-family: var(--serif); font-size: 38px; font-weight: 400; line-height: 1.1; }
 .article-body p, .article-body li { color: #3e4a59; font-size: 17px; line-height: 1.8; }
-.article-body ul { margin: 26px 0; padding: 25px 28px 25px 48px; background: var(--ivory); }
+.article-body > section > p + p { margin-top: 18px; }
+.article-body ul { margin: 28px 0 0; padding: 10px 28px; background: var(--ivory); list-style: none; }
+.article-body li { position: relative; padding: 14px 0 14px 28px; line-height: 1.6; }
+.article-body li + li { border-top: 1px solid var(--line); }
+.article-body li::before { position: absolute; top: 24px; left: 3px; width: 8px; height: 8px; background: var(--gold); content: ""; transform: rotate(45deg); }
+.article-pairs { margin: 28px 0 0; border-top: 1px solid var(--navy); }
+.article-pairs > div { display: grid; grid-template-columns: 220px 1fr; gap: 28px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.article-pairs dt { color: var(--navy); font-size: 17px; font-weight: 650; line-height: 1.45; }
+.article-pairs dd { margin: 0; color: #3e4a59; font-size: 17px; line-height: 1.65; }
 .article-body aside { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; padding: 30px; background: var(--navy); color: white; }
 .article-body aside p { flex: 1 0 100%; margin: 0 0 6px; color: white; font-family: var(--serif); font-size: 26px; }
 .article-body aside a { border: 1px solid rgba(255,255,255,.4); padding: 10px 14px; font-size: 12px; }
@@ -943,7 +952,9 @@ button, input, textarea, select { font: inherit; }
   .article-lead { font-size: 23px; }
   .article-body { margin-top: 52px; }
   .article-body h2 { font-size: 32px; }
-  .article-body p, .article-body li { font-size: 16px; }
+  .article-body p, .article-body li, .article-pairs dt, .article-pairs dd { font-size: 16px; }
+  .article-body ul { padding: 8px 20px; }
+  .article-pairs > div { grid-template-columns: 1fr; gap: 6px; padding: 18px 0; }
   .values-grid article:nth-child(2) { border-top: 0; }
   .founder-photo { min-height: 430px; }
   .article-body .article-author { grid-template-columns: 72px 1fr; gap: 18px; }

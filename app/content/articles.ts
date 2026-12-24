@@ -7,7 +7,7 @@ export type Article = {
   published: string;
   author: string;
   lead: string;
-  sections: { title: string; paragraphs: string[]; points?: string[] }[];
+  sections: { title: string; paragraphs: string[]; points?: string[]; pairs?: { title: string; text: string }[] }[];
   relatedCountry: string;
   sources?: { label: string; href: string }[];
   update?: { date: string; text: string; label: string; href: string };

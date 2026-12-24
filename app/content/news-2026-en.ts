@@ -2,6 +2,45 @@ import type { Article } from "./articles";
 
 export const news2026En: Article[] = [
   {
+    slug: "tech-nation-refusal-next-steps",
+    tag: "United Kingdom · Global Talent",
+    title: "Refused by Tech Nation: endorsement review or new application",
+    description: "How to decide within 28 days whether to ask for a review, what sits behind a refusal reason and what to change before reapplying.",
+    reading: "5 min read",
+    published: "2026-12-24",
+    author: "Nikita Samotsvetov",
+    lead: "You have 28 days to ask for an endorsement review, and new evidence cannot be added to it. So start by working out what happened: the panel misread your documents, or the evidence fell short.",
+    relatedCountry: "uk",
+    sources: [
+      { label: "GOV.UK – If your endorsement application is refused", href: "https://www.gov.uk/global-talent-digital-technology/if-your-endorsement-application-is-refused" },
+      { label: "GOV.UK – Endorsement review form", href: "https://www.gov.uk/government/publications/global-talent-and-tier-1-exceptional-talent-endorsement-review-form" },
+      { label: "GOV.UK – Digital technology criteria", href: "https://www.gov.uk/global-talent-digital-technology/eligibility" },
+      { label: "Tech Nation – Applicant guide", href: "https://technation-globaltalentvisa-guide.notion.site/" },
+      { label: "Edgewater Legal – Refusals and reviews, Home Office data", href: "https://www.edgewaterlegal.com/insight/tech-nation-refusing-almost-90-of-global-talent-endorsement-applications/" },
+      { label: "Edgewater Legal – Approval rates, FOI2026/08464", href: "https://www.edgewaterlegal.com/insight/tech-nation-endorsement-success-rates-by-nationality/" },
+    ],
+    sections: [
+      { title: "Write down the deadlines and the reasons first", paragraphs: ["Count 28 days from the date you received the decision: that is the last day to ask for a review. A review does not extend your permission to stay in the UK, so check your visa expiry separately.", "Then break the letter down by criterion. For each one, note which documents the panel mentioned, what it said about them and which ones it left out. The table will show whether to challenge the decision or strengthen the file."], points: ["The last day to ask for a review", "The criteria that were accepted and those that were not", "The documents the panel assessed", "The documents the letter does not mention"] },
+      { title: "When a review helps", paragraphs: ["A review checks whether the application was handled correctly. It is free, it is carried out by the same endorsing body, and it looks only at what you have already submitted.", "It is worth asking when the documents themselves show the error. Point to the page, the fact and the place in the decision where it was lost. General disagreement is not enough: if the process was followed, the application is not reconsidered.", "Do not count on luck. In Home Office figures collected by Edgewater Legal, about 4% of roughly 1,900 decided review requests succeeded."], points: ["The document was in the application, and the panel wrote that it was missing", "A fact in the decision contradicts the document you attached", "The application was processed incorrectly"] },
+      { title: "When to prepare a new application", paragraphs: ["If the evidence fell short, a review will not add to it. A new application can include different documents and different criteria, although the endorsement fee is payable again.", "Before you file, finish this sentence: “Since last time, what has changed is…”. If the answer is new wording alone, the panel will see the same file."] },
+      { title: "What sits behind a refusal reason", paragraphs: ["We studied 12 refusals that applicants published themselves on a forum. Tech Nation does not publish statistics on reasons, yet the same gaps recur in these letters. Next to each is what usually closes it."], pairs: [
+        { title: "The file shows the company’s success", text: "Add your own decision: a diagram, a plan or dated minutes, with figures before and after." },
+        { title: "There is activity, but no visible impact", text: "Show how outsiders responded: how many entries were considered, how many people attended, who uses your tool." },
+        { title: "The letters are generic", text: "Ask each author to describe one episode they saw themselves: date, action, result." },
+        { title: "Recognition stayed inside the company", text: "Internal awards and a manager’s praise need a replacement: external selection, a publication or an open project." },
+        { title: "The employer does not fit the criterion", text: "If the company lives on services, contracting or retail, letters will not fix it. Check another criterion, another role or another route." },
+        { title: "Everything dates from the last few months", text: "Look for earlier traces of the same work, or give the profile time." },
+      ] },
+      { title: "Three checks before you reapply", paragraphs: ["They take one evening and show whether the file is ready."], points: ["Remove everything that comes from your employer. Is there still recognition from the industry?", "Remove the last year. Is there still a track record?", "Put a strong colleague in the same job into your claim. If the sentence is still true, it describes ordinary work"] },
+      { title: "A three-month plan", paragraphs: ["If the main recognition is still ahead, it will take longer. Better to learn that before paying a new fee."], pairs: [
+        { title: "First two weeks", text: "The table based on the letter, the decision on a review, requests to organisers and referees. Proof of audience or selection often exists already, and nobody has asked for it." },
+        { title: "Second month", text: "Close the weakest criterion with one strong document. One verifiable episode is worth five similar ones." },
+        { title: "Third month", text: "Assemble the file and check figures, dates and roles across the CV, letters and evidence. Give it to someone who knows neither you nor the company." },
+      ] },
+      { title: "Samotsvet’s view", paragraphs: ["Most applicants are refused at the moment: from April 2025 to March 2026 Tech Nation approved 14.4% of applications. You can apply again, and the decision letter shows where to start. That is why we read it line by line before we discuss new documents."] },
+    ],
+  },
+  {
     slug: "uk-hc-791-skilled-worker-ten-years",
     tag: "United Kingdom · Immigration Rules",
     title: "HC 791: ten years to settlement for Skilled Workers, Global Talent unchanged",
