@@ -2,6 +2,28 @@ import type { Article } from "./articles";
 
 export const news2026: Article[] = [
   {
+    slug: "spain-dnv-income-2027",
+    tag: "Испания · Digital Nomad Visa",
+    title: "Digital Nomad Visa: порог дохода в 2027 году и расчет для семьи",
+    description: "С 1 января 2027 года основному заявителю нужен доход от €3\u00A0001 в месяц. Расчет для семьи и проверка перед подачей.",
+    reading: "3 минуты",
+    published: "2026-12-24",
+    author: "Никита Самоцветов",
+    lead: "С 1 января 2027 года минимальная зарплата в Испании (SMI) равна €1\u00A0286 в месяц при 14 выплатах, или €18\u00A0004 в год. От нее считают доход для Digital Nomad Visa, поэтому растет и порог для заявителя и семьи.",
+    relatedCountry: "spain",
+    sources: [
+      { label: "BOE – Real Decreto 1013/2026", href: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24189" },
+      { label: "La Moncloa – SMI на 2027 год", href: "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/trabajo14/paginas/2023/140223-salario-minimo-interprofesional.aspx" },
+      { label: "МИД Испании – требования к средствам для teletrabajo", href: "https://www.exteriores.gob.es/Consulados/bogota/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Colombia&scd=31&scs=Visado+de+residencia+para+teletrabajo+%28n%C3%B3mada+digital%29" },
+    ],
+    sections: [
+      { title: "Правильная база расчета", paragraphs: ["€18\u00A0004 в год делим на 12 месяцев и получаем €1\u00A0500,33. Основному заявителю требуется 200% этой суммы – €3\u00A0000,67, с округлением €3\u00A0001 в месяц.", "Встречается и расчет от одной выплаты: 200% от €1\u00A0286, то есть €2\u00A0572. Если Ваш доход между €2\u00A0572 и €3\u00A0001, до подачи уточните метод в консульстве или UGE."] },
+      { title: "Семья", paragraphs: ["На первого члена семьи требуется еще 75% среднемесячного SMI, на каждого следующего – 25%. Для семьи из трех человек расчетный минимум растет с €4\u00A0273,50 до €4\u00A0501 в месяц."], points: ["Основной заявитель – €3\u00A0001 вместо €2\u00A0849", "Первый член семьи – €1\u00A0125,25 вместо €1\u00A0068,38", "Каждый следующий – €375,08 вместо €356,13"] },
+      { title: "Если Вы подаете на границе года", paragraphs: ["До 31 декабря действует SMI 2026 года. Если решение придет уже в январе, ведомство может применить новую сумму. Безопаснее сразу соответствовать порогу 2027 года."] },
+      { title: "Что проверить до подачи", paragraphs: ["Минимальное соответствие в день расчета не дает устойчивости. Мы сверяем три вещи."], points: ["Доход пересчитан в евро и выше порога с запасом на курс", "Сумма в договоре, счетах и банковской выписке совпадает", "На каждого члена семьи добавлена своя доля"] },
+    ],
+  },
+  {
     slug: "uk-hc-584-global-talent-innovator-founder",
     tag: "Великобритания · Immigration Rules",
     title: "HC 584: что сентябрьские изменения значат для Global Talent и Innovator Founder",
@@ -171,10 +193,11 @@ export const news2026: Article[] = [
     slug: "spain-dnv-income-2026",
     tag: "Испания · Digital Nomad Visa",
     title: "Digital Nomad Visa: порог дохода в 2026 году и расчет для семьи",
-    description: "Актуальный расчет 200%, 75% и 25% испанского SMI после Real Decreto 126/2026.",
+    description: "Расчет 200%, 75% и 25% испанского SMI на 2026 год после Real Decreto 126/2026.",
     reading: "4 минуты",
     published: "2026-02-20",
     author: "Никита Самоцветов",
+    update: { date: "2026-12-24", text: "С 1 января 2027 года действуют новые суммы: основному заявителю нужен доход от €3\u00A0001 в месяц.", label: "Расчет на 2027 год", href: "/blog/spain-dnv-income-2027/" },
     lead: "Испанский SMI на 2026 год установлен на уровне €1 221 при 14 выплатах, или €17 094 в год. Для Digital Nomad Visa годовую сумму нужно привести к среднемесячной базе, а затем применить проценты для заявителя и семьи.",
     relatedCountry: "spain",
     sources: [

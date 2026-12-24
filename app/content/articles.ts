@@ -10,6 +10,7 @@ export type Article = {
   sections: { title: string; paragraphs: string[]; points?: string[] }[];
   relatedCountry: string;
   sources?: { label: string; href: string }[];
+  update?: { date: string; text: string; label: string; href: string };
 };
 
 const evergreenArticles: Article[] = [

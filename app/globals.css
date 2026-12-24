@@ -407,6 +407,9 @@ button, input, textarea, select { font: inherit; }
 .article-page h1 { max-width: 900px; margin: 0; font-family: var(--serif); font-size: clamp(52px, 6.5vw, 78px); font-weight: 400; letter-spacing: -.045em; line-height: .98; }
 .article-byline { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; color: var(--grey); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
 .article-lead { max-width: 760px; margin: 38px 0 0; font-family: var(--serif); font-size: 28px; line-height: 1.4; }
+.article-update { max-width: 760px; margin: 30px 0 0; padding: 18px 22px; border-left: 3px solid var(--gold); background: var(--ivory); font-size: 15px; line-height: 1.7; }
+.article-update strong { display: block; margin-bottom: 4px; font-size: 12px; letter-spacing: .02em; }
+.article-update a { font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
 .article-body { max-width: 720px; margin: 70px auto 0; }
 .article-body section { margin-bottom: 64px; }
 .article-body h2 { margin: 0 0 22px; font-family: var(--serif); font-size: 38px; font-weight: 400; line-height: 1.1; }

@@ -70,7 +70,7 @@ const copy = {
       link: "Все услуги и границы работы",
       items: [
         ["01", "Бесплатная первичная консультация", "Обсудим ситуацию, предварительно определим подходящие варианты и следующий шаг.", "До 20 минут"],
-        ["02", "Аудит профиля", "Проверяем документы и доказательства, сопоставляем их с критериями и готовим письменную стратегию.", "Объем и цена до начала работы"],
+        ["02", "Аудит профиля", "Проверяем документы и доказательства, сопоставляем их с критериями и готовим письменную стратегию.", "UK Global Talent: €290 · 5 рабочих дней"],
         ["03", "Развитие профиля", "Формируем план профессиональных действий и систему фиксации результатов на 3–12 месяцев.", "Когда доказательств пока недостаточно"],
         ["04", "Полное сопровождение", "Ведем стратегию, доказательства, рекомендации, формы, профильных партнеров и подачу.", "Великобритания от €5 000 · США от €8 000"],
       ],
@@ -83,8 +83,8 @@ const copy = {
     ],
     guarantee: {
       eyebrow: "Гарантия работы",
-      title: "При отказе возвращаем средства, уплаченные за подачу",
-      body: "До начала работы фиксируем в договоре маршрут, состав проекта, стоимость и график платежей.",
+      title: "При отказе возвращаем второй платеж – 30% стоимости",
+      body: "После отказа готовим одну повторную подачу без оплаты нашей работы. Маршрут, состав проекта, стоимость и график платежей фиксируем в договоре до начала.",
       stages: [["40%", "При старте", "Стратегия и подготовка"], ["30%", "При подаче", "Возвращаем при отказе"], ["30%", "После одобрения", "Оплачивается по результату"]],
       link: "Полные условия работы",
     },
@@ -95,7 +95,7 @@ const copy = {
         ["Что входит в бесплатную консультацию?", "До 20 минут разговора о Вашей цели, исходной ситуации и следующем шаге. Аудит документов и письменная стратегия относятся к отдельной согласованной работе."],
         ["Нужно ли сначала покупать аудит профиля?", "Формат зависит от задачи. Если ситуация ясна и Вы готовы к подготовке, можно сразу обсудить сопровождение. Если нужен отдельный подробный разбор, согласуем аудит профиля."],
         ["Можно ли обратиться без публикаций и выступлений?", "Да. Проверяем проекты, измеримые результаты, лидерство, рекомендации и независимые подтверждения. При достаточной основе составляем план, который приводит реальные достижения к готовому доказательственному кейсу."],
-        ["Как работает гарантия при отказе?", "Возвращаем средства, уплаченные за подачу. Точные условия возврата фиксируются в договоре до начала работы."],
+        ["Как работает гарантия при отказе?", "Возвращаем второй платеж – 30% стоимости сопровождения – и готовим одну повторную подачу без оплаты нашей работы. Государственные сборы и услуги партнеров оплачиваются отдельно. Точные условия фиксируются в договоре до начала работы."],
       ],
     },
     articles: {
@@ -104,9 +104,9 @@ const copy = {
       all: "Все материалы",
       read: "Читать разбор",
       items: [
+        ["Испания · 24 декабря 2026", "Порог дохода DNV в 2027 году и расчет для семьи", "С 1 января основному заявителю нужен доход от €3\u00A0001 в месяц.", "/blog/spain-dnv-income-2027/"],
         ["США · 27 августа 2026", "Суд отменил приостановку иммиграционных виз: что известно", "Решение окружного суда, практическое возобновление выдачи и вопросы перед консульским этапом EB-1A и NIW.", "/blog/us-immigrant-visa-issuance-pause-russia/"],
         ["Великобритания · 6 марта 2026", "HC 1691: почему правила зависят от даты подачи", "Календарь вступления в силу ключевых положений.", "/blog/uk-hc-1691-dates/"],
-        ["Испания · 20 февраля 2026", "Порог дохода DNV в 2026 году и расчет для семьи", "Расчет 200%, 75% и 25% после повышения испанского SMI.", "/blog/spain-dnv-income-2026/"],
       ],
     },
     closing: ["Обсудим Вашу ситуацию", "Оставьте короткую заявку на бесплатную первичную консультацию. Свяжемся с Вами в течение рабочего дня, чтобы согласовать время."],
@@ -170,7 +170,7 @@ const copy = {
       link: "All services and scope boundaries",
       items: [
         ["01", "Free initial consultation", "We discuss your circumstances, identify suitable options on a preliminary basis and explain the next step.", "Up to 20 minutes"],
-        ["02", "Profile audit", "We review documents and evidence against the criteria and prepare a written strategy.", "Scope and fee agreed in advance"],
+        ["02", "Profile audit", "We review documents and evidence against the criteria and prepare a written strategy.", "UK Global Talent: €290 · 5 working days"],
         ["03", "Profile development", "We create a 3–12 month programme of professional activity and a system for recording results.", "Where the evidence is not yet sufficient"],
         ["04", "Full support", "We manage strategy, evidence, references, forms, specialist partners and filing.", "United Kingdom from €5,000 · United States from €8,000"],
       ],
@@ -183,8 +183,8 @@ const copy = {
     ],
     guarantee: {
       eyebrow: "Our work guarantee",
-      title: "If an application is refused, we refund the amount paid for filing",
-      body: "Before work begins, the route, scope, fee and payment schedule are recorded in the agreement.",
+      title: "If an application is refused, we refund the second payment – 30% of the fee",
+      body: "After a refusal we prepare one repeat filing without charging for our work. The route, scope, fee and payment schedule are recorded in the agreement before work begins.",
       stages: [["40%", "At the start", "Strategy and preparation"], ["30%", "At filing", "Refunded after a refusal"], ["30%", "After approval", "Paid on the outcome"]],
       link: "Full working terms",
     },
@@ -195,7 +195,7 @@ const copy = {
         ["What does the free consultation include?", "A conversation of up to 20 minutes about your objective, circumstances and the next step. A document audit and a written strategy are separate services, agreed in advance."],
         ["Do I need to buy a profile audit first?", "The format depends on your needs. If your circumstances are clear and you are ready to proceed, we can discuss application support directly. If a separate detailed review is needed, we will agree a profile audit."],
         ["Can I approach you without publications or speaking experience?", "Yes. We examine projects, measurable results, leadership, references and independent evidence. Where the foundation is sufficient, we build a plan that turns genuine achievements into a filing-ready evidential case."],
-        ["How does the guarantee work after a refusal?", "We refund the amount paid for filing. The exact refund terms are recorded in the agreement before work begins."],
+        ["How does the guarantee work after a refusal?", "We refund the second payment, which is 30% of the full-support fee, and prepare one repeat filing without charging for our work. Government fees and partner services are paid separately. The exact terms are recorded in the agreement before work begins."],
       ],
     },
     articles: {
@@ -204,9 +204,9 @@ const copy = {
       all: "All articles",
       read: "Read the analysis",
       items: [
+        ["Spain · 24 December 2026", "The 2027 DNV income threshold and family calculation", "From 1 January the principal applicant needs at least €3,001 a month.", "/blog/spain-dnv-income-2027/"],
         ["United States · 27 August 2026", "Court vacates the immigrant-visa pause: what is known", "The district court ruling, practical resumption of issuance and questions before an EB-1A or NIW consular stage.", "/blog/us-immigrant-visa-issuance-pause-russia/"],
         ["United Kingdom · 6 March 2026", "HC 1691: why the filing date determines which rules apply", "A timetable for the key changes.", "/blog/uk-hc-1691-dates/"],
-        ["Spain · 20 February 2026", "The 2026 DNV income threshold and family calculation", "The 200%, 75% and 25% calculation following the SMI increase.", "/blog/spain-dnv-income-2026/"],
       ],
     },
     closing: ["Let us discuss your circumstances", "Complete the short form to request a free initial consultation. We will contact you within one working day to arrange a time."],

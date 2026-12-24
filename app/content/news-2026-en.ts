@@ -2,6 +2,28 @@ import type { Article } from "./articles";
 
 export const news2026En: Article[] = [
   {
+    slug: "spain-dnv-income-2027",
+    tag: "Spain · Digital Nomad Visa",
+    title: "Digital Nomad Visa: the 2027 income threshold and family calculation",
+    description: "From 1 January 2027 the principal applicant needs at least €3,001 a month. Family amounts and checks before filing.",
+    reading: "3 min read",
+    published: "2026-12-24",
+    author: "Nikita Samotsvetov",
+    lead: "From 1 January 2027, Spain's minimum wage (SMI) is €1,286 a month across 14 payments, or €18,004 a year. The Digital Nomad Visa income requirement is based on it, so the threshold rises for the applicant and the family.",
+    relatedCountry: "spain",
+    sources: [
+      { label: "BOE – Royal Decree 1013/2026", href: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24189" },
+      { label: "La Moncloa – SMI for 2027", href: "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/trabajo14/paginas/2023/140223-salario-minimo-interprofesional.aspx" },
+      { label: "Spanish Ministry of Foreign Affairs – telework financial requirements", href: "https://www.exteriores.gob.es/Consulados/bogota/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Colombia&scd=31&scs=Visado+de+residencia+para+teletrabajo+%28n%C3%B3mada+digital%29" },
+    ],
+    sections: [
+      { title: "The correct calculation base", paragraphs: ["Dividing €18,004 by 12 gives €1,500.33 a month. The principal applicant needs 200% of that amount: €3,000.67, rounded up to €3,001 a month.", "Some calculations start from a single payment instead: 200% of €1,286, or €2,572. If your income falls between €2,572 and €3,001, ask the consulate or UGE which method applies before you file."] },
+      { title: "Family members", paragraphs: ["The first family member adds 75% of the average monthly SMI and each additional member adds 25%. The calculated minimum for a family of three rises from €4,273.50 to €4,501 a month."], points: ["Principal applicant – €3,001, previously €2,849", "First family member – €1,125.25, previously €1,068.38", "Each additional family member – €375.08, previously €356.13"] },
+      { title: "Filing around the turn of the year", paragraphs: ["The 2026 SMI applies until 31 December. If the decision arrives in January, the authority may apply the new figure. It is safer to meet the 2027 threshold from the start."] },
+      { title: "What to check before filing", paragraphs: ["Meeting the minimum on one calculation date provides little resilience. We check three things."], points: ["Income, converted to euros, clears the threshold with a margin for exchange rates", "The contract, invoices and bank statement show the same amount", "Each family member's share has been added"] },
+    ],
+  },
+  {
     slug: "uk-hc-584-global-talent-innovator-founder",
     tag: "United Kingdom · Immigration Rules",
     title: "HC 584: what the September changes mean for Global Talent and Innovator Founder",
@@ -171,10 +193,11 @@ export const news2026En: Article[] = [
     slug: "spain-dnv-income-2026",
     tag: "Spain · Digital Nomad Visa",
     title: "Digital Nomad Visa: the 2026 income threshold and family calculation",
-    description: "The current calculation using 200%, 75% and 25% of the Spanish SMI after Royal Decree 126/2026.",
+    description: "The 2026 calculation using 200%, 75% and 25% of the Spanish SMI after Royal Decree 126/2026.",
     reading: "4 min read",
     published: "2026-02-20",
     author: "Nikita Samotsvetov",
+    update: { date: "2026-12-24", text: "New amounts apply from 1 January 2027: the principal applicant needs at least €3,001 a month.", label: "The 2027 calculation", href: "/en/blog/spain-dnv-income-2027/" },
     lead: "Spain's SMI for 2026 is €1,221 across 14 payments, or €17,094 a year. For the Digital Nomad Visa, the annual amount must be converted to an average monthly figure before applying the percentages for the principal applicant and family.",
     relatedCountry: "spain",
     sources: [
