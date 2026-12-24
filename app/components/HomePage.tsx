@@ -69,6 +69,7 @@ const copy = {
       title: "Начинаем с бесплатной консультации",
       intro: "После разговора определяем, нужна ли отдельная проверка документов, развитие профиля или полное сопровождение. Состав и цена платной работы фиксируются заранее.",
       link: "Все услуги и границы работы",
+      auditLink: "Что входит в аудит Global Talent",
       items: [
         ["01", "Бесплатная первичная консультация", "Обсудим ситуацию, предварительно определим подходящие варианты и следующий шаг.", "До 20 минут"],
         ["02", "Аудит профиля", "Проверяем документы и доказательства, сопоставляем их с критериями и готовим письменную стратегию.", "UK Global Talent: €290 · 5 рабочих дней"],
@@ -170,6 +171,7 @@ const copy = {
       title: "We begin with a free consultation",
       intro: "After the conversation, we establish whether you need a document review, profile development or full support. Scope and fee are agreed before paid work begins.",
       link: "All services and scope boundaries",
+      auditLink: "What the Global Talent audit includes",
       items: [
         ["01", "Free initial consultation", "We discuss your circumstances, identify suitable options on a preliminary basis and explain the next step.", "Up to 20 minutes"],
         ["02", "Profile audit", "We review documents and evidence against the criteria and prepare a written strategy.", "UK Global Talent: €290 · 5 working days"],
@@ -270,7 +272,7 @@ export function HomePage({ locale = "ru" }: { locale?: Locale }) {
 
       <section className="section-shell section-block services-section" id="services">
         <Heading eyebrow={text.services.eyebrow} title={text.services.title} intro={text.services.intro} />
-        <div className="service-card-grid service-card-grid-four">{text.services.items.map(([number, title, body, meta]) => <article key={number}><span>{number}</span><h3>{title}</h3><p>{body}</p><strong>{meta}</strong></article>)}</div>
+        <div className="service-card-grid service-card-grid-four">{text.services.items.map(([number, title, body, meta]) => <article key={number}><span>{number}</span><h3>{title}</h3><p>{body}</p><strong>{meta}</strong>{number === "02" && <Link className="service-more" href={withTrailingSlash(`${base}/audit`)}>{text.services.auditLink} <span aria-hidden="true">→</span></Link>}</article>)}</div>
         <Link className="text-link" href={servicesPath}>{text.services.link} <span aria-hidden="true">↗</span></Link>
       </section>
 
