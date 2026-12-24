@@ -53,7 +53,7 @@ export default async function EnglishCountryPage({ params }: { params: Promise<{
 
         <section className="section-shell country-regulatory">
           <p className="eyebrow">Project team</p>
-          <div><h2>{item.headings.team}</h2><p>{SERVICE_MODEL_EN}</p><Link className="text-link" href="/en/legal/">How the agency works <span aria-hidden="true">↗</span></Link></div>
+          <div><h2>{item.headings.team}</h2><p>{item.code === "US" ? item.regulatory : SERVICE_MODEL_EN}</p><Link className="text-link" href="/en/legal/">How the agency works <span aria-hidden="true">↗</span></Link></div>
         </section>
 
         <section className="section-shell sources-block">

@@ -9,7 +9,7 @@ export const countryFaqs = {
   usa: [
     ["Как выбрать между O-1, EB-1A и EB-2 NIW?", "Сначала определяем нужный результат и допустимый формат работы, затем отдельно проверяем достижения, независимое признание и будущую деятельность в США. Одинаковый набор фактов оценивается по-разному в каждой программе."],
     ["Отсутствие публикаций исключает американский талант-маршрут?", "Нет. Публикации могут усиливать кейс, но не заменяют анализ всей доказательной базы. Мы также проверяем роль в значимых проектах, измеримый вклад, судейство, награды, рекомендателей и другие независимые подтверждения."],
-    ["Кто ведет юридическую часть американского дела?", "Samotsvet отвечает за стратегию, доказательства и управление проектом. Юридический этап и вопросы, требующие права практиковать в США, ведет партнер с действующей американской адвокатской лицензией."],
+    ["Кто ведет юридическую часть американского дела?", "Партнер с действующей американской адвокатской лицензией. Он выбирает категорию, отвечает за стратегию петиции и подачу. Samotsvet готовит доказательства и документы, ведет рекомендателей и сроки."],
   ],
   spain: [
     ["Чем различается подача сотрудника и ИП или контрактора?", "Сотрудник зарубежной компании подтверждает трудовые отношения, а ИП или контрактор – самостоятельную деятельность и договоры с заказчиками. Состав доказательств, требования к стажу отношений и социальному страхованию проверяются отдельно."],
@@ -32,7 +32,7 @@ export const countryFaqsEn = {
   usa: [
     ["How do I compare O-1, EB-1A and EB-2 NIW?", "We first define the required outcome and acceptable working arrangement, then assess achievement, independent recognition and the proposed US activity. The same facts carry different weight under each programme."],
     ["Does having no publications rule out a US talent route?", "No. Publications may strengthen a matter, but they do not replace a review of the complete record. We also examine significant projects, measurable contribution, judging, awards, referees and other independent evidence."],
-    ["Who handles the US legal work?", "Samotsvet leads strategy, evidence and project management. The legal stage and matters requiring the right to practise in the United States are handled by a partner holding a current US attorney licence."],
+    ["Who handles the US legal work?", "Our partner, an attorney with a current US licence. They choose the category and are responsible for the petition strategy and the filing. Samotsvet prepares the evidence and documents and keeps referees and deadlines on track."],
   ],
   spain: [
     ["How does an employee application differ from an independent contractor application?", "An overseas employee proves the employment relationship, while a self-employed person or contractor proves independent activity and client contracts. Relationship history, social-security position and supporting evidence are reviewed separately."],

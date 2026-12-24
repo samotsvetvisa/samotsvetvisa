@@ -128,7 +128,7 @@ export const countriesEn: CountryPageData[] = [
     headings: {
       routes: "Four categories with different immigration outcomes",
       risks: "Separate risks for EB-1A, NIW, O-1 and E-2",
-      team: "A US matter: strategy, petition and specialist partners",
+      team: "A US case: who is responsible for what",
       sources: "USCIS and Department of State rules for all four categories",
       sourcesNote: "For immigrant petitions, check the USCIS Policy Manual and form instructions. For E-2, also check the procedure at the relevant consulate.",
       closing: "Compare status, evidence and the proposed work in the United States",
@@ -178,7 +178,7 @@ export const countriesEn: CountryPageData[] = [
         ],
       },
     ],
-    regulatory: "Samotsvet manages US matters end to end: strategy, profile development, evidence, referees, the petition bundle and the filing process through to the decision.",
+    regulatory: "Samotsvet prepares the evidence: we strengthen the profile, check facts against primary sources, assemble the petition exhibits and keep referees and deadlines on track. The category, the petition strategy and the filing are led by our partner, an attorney with a current US licence.",
     processing: {
       title: "Route-specific processing times",
       headers: ["Route", "Premium processing", "Standard processing"],

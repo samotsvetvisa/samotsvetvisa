@@ -81,7 +81,7 @@ export default async function CountryPage({ params }: { params: Promise<{ slug: 
           <p className="eyebrow">Команда проекта</p>
           <div>
             <h2>{item.headings.team}</h2>
-            <p>{SERVICE_MODEL_RU}</p>
+            <p>{item.code === "US" ? item.regulatory : SERVICE_MODEL_RU}</p>
             <Link className="text-link" href="/legal/">Как устроена работа агентства <span aria-hidden="true">↗</span></Link>
           </div>
         </section>
