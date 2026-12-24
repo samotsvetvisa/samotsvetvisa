@@ -36,7 +36,7 @@ const copy = {
     fitTitle: "Кому подходит",
     fit: [
       ["Собираете кейс сами", "Нужен внешний взгляд до отправки документов в Tech Nation."],
-      ["Уже получили отказ", "Разбираем решение и говорим, что делать дальше: пересмотр, новая подача или другой маршрут."],
+      ["Уже получили отказ", "Разбираем решение и показываем варианты: пересмотр, новая подача или другой маршрут."],
       ["Работаете с консультантом", "Нужно второе мнение по готовому комплекту."],
     ],
     stepsEyebrow: "Порядок работы",
@@ -90,7 +90,7 @@ const copy = {
     fitTitle: "Who it is for",
     fit: [
       ["You are preparing the case yourself", "You want an outside view before the documents go to Tech Nation."],
-      ["You have been refused", "We read the decision and advise on the next step: a review, a new application or another route."],
+      ["You have been refused", "We read the decision and set out the options: a review, a new application or another route."],
       ["You already have a consultant", "You want a second opinion on a finished bundle."],
     ],
     stepsEyebrow: "Working order",
