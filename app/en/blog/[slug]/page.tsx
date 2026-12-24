@@ -7,7 +7,7 @@ import { SiteFooter } from "../../../components/SiteFooter";
 import { SiteHeader } from "../../../components/SiteHeader";
 import { formatArticleDate } from "../../../content/article-date";
 import { articlesEn } from "../../../content/articles-en";
-import { pageMetadata, SITE_URL } from "../../../site";
+import { OG_IMAGE, pageMetadata, SITE_URL } from "../../../site";
 
 export function generateStaticParams() { return articlesEn.map(({ slug }) => ({ slug })); }
 
@@ -23,7 +23,7 @@ export default async function EnglishArticlePage({ params }: { params: Promise<{
   if (!article) notFound();
   const isEditorial = article.author === "Samotsvet editorial team";
   const consultationCountry = ({ uk: "uk", usa: "usa", spain: "spain", france: "france" } as const)[article.relatedCountry];
-  const articleSchema = { "@context": "https://schema.org", "@type": "Article", headline: article.title, description: article.description, datePublished: article.published, dateModified: article.update?.date ?? article.published, author: isEditorial ? { "@type": "Organization", name: "Samotsvet", url: SITE_URL } : { "@type": "Person", name: article.author, url: `${SITE_URL}/en/about#nikita` }, publisher: { "@id": `${SITE_URL}/#organisation` }, mainEntityOfPage: `${SITE_URL}/en/blog/${article.slug}`, image: `${SITE_URL}/og-samotsvet.png` };
+  const articleSchema = { "@context": "https://schema.org", "@type": "Article", headline: article.title, description: article.description, datePublished: article.published, dateModified: article.update?.date ?? article.published, author: isEditorial ? { "@type": "Organization", name: "Samotsvet", url: SITE_URL } : { "@type": "Person", name: article.author, url: `${SITE_URL}/en/about#nikita` }, publisher: { "@id": `${SITE_URL}/#organisation` }, mainEntityOfPage: `${SITE_URL}/en/blog/${article.slug}`, image: `${SITE_URL}${OG_IMAGE}` };
 
   return (
     <><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} /><SiteHeader locale="en" /><main>

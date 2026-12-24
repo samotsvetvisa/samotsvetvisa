@@ -8,7 +8,7 @@ import { SiteHeader } from "../../components/SiteHeader";
 import { formatArticleDate } from "../../content/article-date";
 import { articles } from "../../content/articles";
 import { articlesEn } from "../../content/articles-en";
-import { pageMetadata, SITE_URL } from "../../site";
+import { OG_IMAGE, pageMetadata, SITE_URL } from "../../site";
 
 export function generateStaticParams() { return articles.map(({ slug }) => ({ slug })); }
 
@@ -42,7 +42,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       : { "@type": "Person", name: article.author, url: `${SITE_URL}/about#nikita` },
     publisher: { "@id": `${SITE_URL}/#organisation` },
     mainEntityOfPage: `${SITE_URL}/blog/${article.slug}`,
-    image: `${SITE_URL}/og-samotsvet.png`,
+    image: `${SITE_URL}${OG_IMAGE}`,
   };
 
   return (

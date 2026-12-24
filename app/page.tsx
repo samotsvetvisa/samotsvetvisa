@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { HomePage } from "./components/HomePage";
+import { OG_IMAGE } from "./site";
 
 export const metadata: Metadata = {
   title: { absolute: "Samotsvet: иммиграция и релокация под ключ" },
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "ru_RU",
     siteName: "Samotsvet",
-    images: [{ url: "/og-samotsvet.png", width: 1200, height: 630, alt: "Samotsvet: иммиграция и релокация под ключ" }],
+    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: "Samotsvet: иммиграция и релокация под ключ" }],
   },
 };
 
