@@ -2,6 +2,49 @@ import type { Article } from "./articles";
 
 export const news2026: Article[] = [
   {
+    slug: "uk-hc-791-skilled-worker-ten-years",
+    tag: "Великобритания · Immigration Rules",
+    title: "HC 791: ПМЖ для Skilled Worker через 10 лет, Global Talent по прежним срокам",
+    description: "С 27 января 2027 года стандартный срок до ПМЖ для Skilled Worker вырастет до 10 лет. Для Global Talent остаются 3 или 5 лет.",
+    reading: "3 минуты",
+    published: "2026-12-24",
+    author: "Редакция Samotsvet",
+    lead: "10 декабря 2026 года Home Office опубликовал пакет HC 791. С 27 января 2027 года стандартный срок до ПМЖ (ILR) для Skilled Worker вырастет с 5 до 10 лет. Правила Global Talent пакет не меняет.",
+    relatedCountry: "uk",
+    sources: [
+      { label: "GOV.UK – Statement of Changes HC 791", href: "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026" },
+      { label: "GOV.UK – пояснительная записка к HC 791, пункты 5.2–5.14", href: "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible" },
+      { label: "GOV.UK – Appendix Global Talent, пункты GT 11.1–11.3", href: "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-global-talent" },
+    ],
+    sections: [
+      { title: "Кто сохраняет пять лет", paragraphs: ["Пятилетний путь остается у тех, кому спонсор платит не меньше £50\u00A0271 в год, и у части профессий в здравоохранении, образовании и уходе. У каждой группы есть дополнительные условия.", "Для тех, кто проходит по зарплате, это одна попытка: подать нужно в течение 28 дней после завершения пяти лет. Если пять лет закончатся в период разрешения, которое действует на 27 января 2027 года, подать можно до конца этого разрешения. После пропуска или отказа потребуются еще пять лет."], points: ["Подача до 26 января 2027 года включительно – прежние правила", "Подача с 27 января 2027 года – 10 лет как стандартный срок"] },
+      { title: "Что с Global Talent", paragraphs: ["Для эндорсмента Tech Nation по категории Exceptional Talent срок до ПМЖ остается 3 года, по категории Exceptional Promise – 5 лет.", "В этот срок можно засчитать время основного заявителя на Skilled Worker, Innovator Founder, Scale-up и нескольких других визах."] },
+      { title: "Взгляд Samotsvet", paragraphs: ["Если Вы работаете в Великобритании по Skilled Worker с зарплатой ниже £50\u00A0271, посчитайте оба срока: по новому правилу и по Global Talent. Для перехода нужен эндорсмент, поэтому начинать стоит с проверки доказательств.", "Home Office вводит Earned Settlement по частям. Правила для других маршрутов могут измениться, дат следующих этапов пока нет."] },
+    ],
+  },
+  {
+    slug: "spain-dnv-income-2027",
+    tag: "Испания · Digital Nomad Visa",
+    title: "Digital Nomad Visa: порог дохода в 2027 году и расчет для семьи",
+    description: "С 1 января 2027 года основному заявителю нужен доход от €3\u00A0001 в месяц. Расчет для семьи и проверка перед подачей.",
+    reading: "3 минуты",
+    published: "2026-12-24",
+    author: "Никита Самоцветов",
+    lead: "С 1 января 2027 года минимальная зарплата в Испании (SMI) равна €1\u00A0286 в месяц при 14 выплатах, или €18\u00A0004 в год. От нее считают доход для Digital Nomad Visa, поэтому растет и порог для заявителя и семьи.",
+    relatedCountry: "spain",
+    sources: [
+      { label: "BOE – Real Decreto 1013/2026", href: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24189" },
+      { label: "La Moncloa – SMI на 2027 год", href: "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/trabajo14/paginas/2023/140223-salario-minimo-interprofesional.aspx" },
+      { label: "МИД Испании – требования к средствам для teletrabajo", href: "https://www.exteriores.gob.es/Consulados/bogota/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Colombia&scd=31&scs=Visado+de+residencia+para+teletrabajo+%28n%C3%B3mada+digital%29" },
+    ],
+    sections: [
+      { title: "Правильная база расчета", paragraphs: ["€18\u00A0004 в год делим на 12 месяцев и получаем €1\u00A0500,33. Основному заявителю требуется 200% этой суммы – €3\u00A0000,67, с округлением €3\u00A0001 в месяц.", "Встречается и расчет от одной выплаты: 200% от €1\u00A0286, то есть €2\u00A0572. Если Ваш доход между €2\u00A0572 и €3\u00A0001, до подачи уточните метод в консульстве или UGE."] },
+      { title: "Семья", paragraphs: ["На первого члена семьи требуется еще 75% среднемесячного SMI, на каждого следующего – 25%. Для семьи из трех человек расчетный минимум растет с €4\u00A0273,50 до €4\u00A0501 в месяц."], points: ["Основной заявитель – €3\u00A0001 вместо €2\u00A0849", "Первый член семьи – €1\u00A0125,25 вместо €1\u00A0068,38", "Каждый следующий – €375,08 вместо €356,13"] },
+      { title: "Если Вы подаете на границе года", paragraphs: ["До 31 декабря действует SMI 2026 года. Если решение придет уже в январе, ведомство может применить новую сумму. Безопаснее сразу соответствовать порогу 2027 года."] },
+      { title: "Что проверить до подачи", paragraphs: ["Минимальное соответствие в день расчета не дает устойчивости. Мы сверяем три вещи."], points: ["Доход пересчитан в евро и выше порога с запасом на курс", "Сумма в договоре, счетах и банковской выписке совпадает", "На каждого члена семьи добавлена своя доля"] },
+    ],
+  },
+  {
     slug: "uk-hc-584-global-talent-innovator-founder",
     tag: "Великобритания · Immigration Rules",
     title: "HC 584: что сентябрьские изменения значат для Global Talent и Innovator Founder",
@@ -50,6 +93,7 @@ export const news2026: Article[] = [
     reading: "4 минуты",
     published: "2026-08-28",
     author: "Редакция Samotsvet",
+    update: { date: "2026-12-24", text: "9 декабря суд обязал Госдепартамент принять все разумные меры, чтобы до 19 марта 2027 года пересмотреть отказы, вынесенные только из-за этой паузы. Апелляция правительства продолжается.", label: "Материалы дела CLINIC v. Rubio", href: "https://www.nilc.org/litigation/clinic-v-rubio/" },
     lead: "Госдепартамент подтвердил, что с 21 августа 2026 года прежняя приостановка выдачи иммиграционных виз гражданам 75 стран, включая Россию, больше не действует.",
     relatedCountry: "usa",
     sources: [
@@ -71,6 +115,7 @@ export const news2026: Article[] = [
     reading: "6 минут",
     published: "2026-08-27",
     author: "Никита Самоцветов",
+    update: { date: "2026-12-24", text: "9 декабря суд обязал Госдепартамент принять все разумные меры, чтобы до 19 марта 2027 года пересмотреть отказы, вынесенные только из-за этой паузы. Апелляция правительства продолжается.", label: "Материалы дела CLINIC v. Rubio", href: "https://www.nilc.org/litigation/clinic-v-rubio/" },
     lead: "21 января 2026 года Госдепартамент США приостановил выдачу иммиграционных виз гражданам России. 21 августа федеральный окружной суд Нью-Йорка признал политику незаконной и отменил ее. Это не решение Верховного суда, а практическое исполнение на 26 августа все еще оспаривалось.",
     relatedCountry: "usa",
     sources: [
@@ -131,11 +176,12 @@ export const news2026: Article[] = [
   {
     slug: "uk-earned-settlement-proposal",
     tag: "Великобритания · Постоянное проживание",
-    title: "Десятилетний путь к ILR пока не стал действующим правилом",
-    description: "Что в модели Earned Settlement является предложением, а какие сроки действуют сейчас.",
+    title: "Earned Settlement: что предлагала консультация 2025 года",
+    description: "Что входило в модель Earned Settlement и чем предложение отличается от правил, принятых в декабре 2026 года.",
     reading: "4 минуты",
     published: "2025-11-21",
     author: "Никита Самоцветов",
+    update: { date: "2026-12-24", text: "10 декабря вышел пакет HC 791: с 27 января 2027 года стандартный срок до ПМЖ для Skilled Worker вырастет до 10 лет. Правила Global Talent и Innovator Founder он не меняет.", label: "Разбор HC 791", href: "/blog/uk-hc-791-skilled-worker-ten-years/" },
     lead: "Модель Earned Settlement была опубликована как консультационное предложение. Указанный в ней десятилетний базовый срок сам по себе не стал действующим правилом.",
     relatedCountry: "uk",
     sources: [
@@ -171,10 +217,11 @@ export const news2026: Article[] = [
     slug: "spain-dnv-income-2026",
     tag: "Испания · Digital Nomad Visa",
     title: "Digital Nomad Visa: порог дохода в 2026 году и расчет для семьи",
-    description: "Актуальный расчет 200%, 75% и 25% испанского SMI после Real Decreto 126/2026.",
+    description: "Расчет 200%, 75% и 25% испанского SMI на 2026 год после Real Decreto 126/2026.",
     reading: "4 минуты",
     published: "2026-02-20",
     author: "Никита Самоцветов",
+    update: { date: "2026-12-24", text: "С 1 января 2027 года действуют новые суммы: основному заявителю нужен доход от €3\u00A0001 в месяц.", label: "Расчет на 2027 год", href: "/blog/spain-dnv-income-2027/" },
     lead: "Испанский SMI на 2026 год установлен на уровне €1 221 при 14 выплатах, или €17 094 в год. Для Digital Nomad Visa годовую сумму нужно привести к среднемесячной базе, а затем применить проценты для заявителя и семьи.",
     relatedCountry: "spain",
     sources: [
@@ -290,11 +337,12 @@ export const news2026: Article[] = [
   {
     slug: "us-immigrant-worker-rulemaking",
     tag: "США · Предлагаемые правила",
-    title: "Будущее правило по EB-1A и NIW: что известно сейчас",
+    title: "Проект новых правил по EB-1A и NIW снят: что планировало DHS",
     description: "Статус проекта DHS по модернизации требований к employment-based petitions.",
     reading: "4 минуты",
     published: "2025-09-23",
     author: "Никита Самоцветов",
+    update: { date: "2026-12-24", text: "USCIS снял этот проект с программы регулирования, запись вышла в Federal Register 14 августа 2026 года. Для EB-1A и NIW действуют прежние правила.", label: "Federal Register, пункт 258", href: "https://www.govinfo.gov/content/pkg/FR-2026-08-14/pdf/2026-16605.pdf" },
     lead: "В федеральной программе регулирования появился проект Petition for Immigrant Worker Reforms, который должен уточнить требования к EB-1A, EB-2 NIW и другим трудовым категориям. Публикация в Unified Agenda описывала планируемое правило, а не действующую норму.",
     relatedCountry: "usa",
     sources: [
@@ -396,6 +444,7 @@ export const news2026: Article[] = [
     reading: "6 минут",
     published: "2026-08-12",
     author: "Никита Самоцветов",
+    update: { date: "2026-12-24", text: "С 27 января 2027 года десятилетний срок до ПМЖ в Великобритании становится правилом для Skilled Worker. Для Global Talent сроки прежние.", label: "Разбор HC 791", href: "/blog/uk-hc-791-skilled-worker-ten-years/" },
     lead: "У изменений 2026 года разные юридические статусы: часть норм уже действует, часть вступит позже, а британская десятилетняя модель остается предложением.",
     relatedCountry: "uk",
     sources: [
