@@ -46,6 +46,8 @@ button, input, textarea, select { font: inherit; }
 .hero h1 { max-width: 720px; margin: 0; font-family: var(--serif); font-size: clamp(50px, 5.2vw, 72px); font-weight: 400; letter-spacing: -.045em; line-height: 1; }
 .hero-lede { max-width: 650px; margin: 25px 0 0; color: var(--grey); font-size: 17px; line-height: 1.65; }
 .hero-routes { margin: 18px 0 0; color: var(--navy); font-size: 12px; font-weight: 700; letter-spacing: .08em; }
+.hero-refund { position: relative; display: inline-block; width: fit-content; margin: 16px 0 0; padding-left: 20px; color: var(--navy); font-size: 14px; font-weight: 700; line-height: 1.5; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 4px; }
+.hero-refund::before { position: absolute; top: 8px; left: 1px; width: 6px; height: 6px; background: var(--gold); content: ""; transform: rotate(45deg); }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
 .button { display: inline-flex; min-height: 52px; align-items: center; justify-content: center; padding: 0 23px; border: 1px solid transparent; font-size: 16px; font-weight: 650; transition: transform .2s ease, background .2s ease, color .2s ease; }
 .button:hover { transform: translateY(-2px); }
