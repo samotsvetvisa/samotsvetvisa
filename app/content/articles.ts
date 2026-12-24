@@ -5,6 +5,8 @@ export type Article = {
   description: string;
   reading: string;
   published: string;
+  /** День публикации на сайте, если статья стоит по дате события. */
+  prepared?: string;
   author: string;
   lead: string;
   sections: { title: string; paragraphs: string[]; points?: string[]; pairs?: { title: string; text: string }[] }[];
@@ -314,7 +316,8 @@ const evergreenArticles: Article[] = [
   },
 ];
 
+import { eventArticles } from "./events";
 import { news2026 } from "./news-2026";
 
-export const articles: Article[] = [...news2026, ...evergreenArticles]
+export const articles: Article[] = [...news2026, ...eventArticles, ...evergreenArticles]
   .sort((left, right) => right.published.localeCompare(left.published));

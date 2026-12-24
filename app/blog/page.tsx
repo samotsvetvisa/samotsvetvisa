@@ -19,7 +19,7 @@ export default function BlogPage() {
       <main>
         <section className="inner-hero section-shell">
           <div><p className="eyebrow">Блог Samotsvet</p><h1>Аналитика иммиграционных правил и практики</h1></div>
-          <p>Проверяем официальные источники, анализируем изменения и объясняем их влияние на подготовку и подачу.</p>
+          <p>Проверяем официальные источники, анализируем изменения и объясняем их влияние на подготовку и подачу. Статьи о событиях стоят по дате события, день публикации указан внутри.</p>
         </section>
         <section className="section-shell blog-list">
           {articles.map((article, index) => (

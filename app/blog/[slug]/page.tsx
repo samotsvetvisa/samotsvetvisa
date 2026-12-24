@@ -35,8 +35,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     "@type": "Article",
     headline: article.title,
     description: article.description,
-    datePublished: article.published,
-    dateModified: article.update?.date ?? article.published,
+    datePublished: article.prepared ?? article.published,
+    dateModified: article.update?.date ?? article.prepared ?? article.published,
     author: isEditorial
       ? { "@type": "Organization", name: "Samotsvet", url: SITE_URL }
       : { "@type": "Person", name: article.author, url: `${SITE_URL}/about#nikita` },
@@ -54,7 +54,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           <header>
             <p className="eyebrow">{article.tag}</p>
             <h1>{article.title}</h1>
-            <div className="article-byline">{isEditorial ? <span>{article.author}</span> : <Link href="/about/#nikita">{article.author}</Link>}<span aria-hidden="true">{" · "}</span><span>{article.reading}</span><span aria-hidden="true">{" · "}</span><time dateTime={article.published}>Опубликовано {formatArticleDate(article.published)}</time></div>
+            <div className="article-byline">{isEditorial ? <span>{article.author}</span> : <Link href="/about/#nikita">{article.author}</Link>}<span aria-hidden="true">{" · "}</span><span>{article.reading}</span><span aria-hidden="true">{" · "}</span>{article.prepared ? <><time dateTime={article.published}>Событие {formatArticleDate(article.published)}</time><span aria-hidden="true">{" · "}</span><time dateTime={article.prepared}>Опубликовано {formatArticleDate(article.prepared)}</time></> : <time dateTime={article.published}>Опубликовано {formatArticleDate(article.published)}</time>}</div>
             <p className="article-lead">{article.lead}</p>
             {article.update && <p className="article-update"><strong>Обновление от {formatArticleDate(article.update.date)}</strong> {article.update.text} <Link href={article.update.href}>{article.update.label} <span aria-hidden="true">→</span></Link></p>}
           </header>
