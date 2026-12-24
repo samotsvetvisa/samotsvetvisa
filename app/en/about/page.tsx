@@ -20,8 +20,8 @@ export default function EnglishAboutPage() {
       <SiteHeader locale="en" />
       <main>
         <section className="inner-hero section-shell about-hero">
-          <div><p className="eyebrow">Nikita Samotsvetov&apos;s agency</p><h1>Founder-led strategy. Team delivery</h1></div>
-          <p>Nikita is responsible for methodology, strategy and quality control. The Samotsvet team develops evidence and documents, co-ordinates specialist partners and manages the agreed process through to the decision.</p>
+          <div><p className="eyebrow">Nikita Samotsvetov&apos;s agency</p><h1>The founder leads every case</h1></div>
+          <p>Nikita personally leads every case from strategy to decision. The team helps with research and document production, and specialist partners handle their own areas.</p>
         </section>
 
         <section className="section-shell founder-profile" id="nikita">
@@ -29,7 +29,7 @@ export default function EnglishAboutPage() {
           <div className="founder-copy">
             <p className="eyebrow">Founder</p>
             <h2>Nikita Samotsvetov</h2>
-            <p className="founder-role">Founder and practice lead. Responsible for methodology, strategy on complex projects and quality control.</p>
+            <p className="founder-role">Founder and practice lead. Personally leads every case: strategy, evidence and final review.</p>
             <p>Since 2021, more than <strong>10,000 professional profiles</strong> have passed through Nikita&apos;s work in agencies and directly. Taken together, this experience includes <strong>more than 800 completed client matters</strong>, including over 200 UK matters.</p>
             <p>Before founding Samotsvet, Nikita worked for several immigration agencies in Europe and the United Kingdom. He reviewed immigration profiles, launched new service lines and served as a partner in relocation businesses. That experience shaped the team&apos;s methodology: comparing possible routes, identifying the evidence required, checking sources and reconciling information across documents.</p>
             <p>In 2023, Nikita completed the <strong>LLM in International Law and Global Governance</strong> at the University of Leeds.</p>

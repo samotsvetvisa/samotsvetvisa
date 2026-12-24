@@ -14,8 +14,8 @@ const copy = {
   ru: {
     hero: {
       eyebrow: "Samotsvet - миграция и релокация под ключ",
-      title: "Возьмем на себя подготовку Вашей иммиграции",
-      body: "Помогаем специалистам и предпринимателям выбрать маршрут для себя и семьи. Определяем стратегию, организуем подготовку документов, работу профильных партнеров и сопровождение подачи.",
+      title: "Найдем причину отказа до подачи",
+      body: "Готовим визы талантов и Digital Nomad под ключ: проверяем кейс, собираем доказательства и ведем подачу. Если кейс не выдержит проверки, скажем об этом сразу.",
       routes: "Великобритания · США · Испания · Франция",
       founder: "Никита Самоцветов",
       role: "Фаундер Samotsvet",
@@ -68,6 +68,7 @@ const copy = {
       title: "Начинаем с бесплатной консультации",
       intro: "После разговора определяем, нужна ли отдельная проверка документов, развитие профиля или полное сопровождение. Состав и цена платной работы фиксируются заранее.",
       link: "Все услуги и границы работы",
+      auditLink: "Что входит в аудит Global Talent",
       items: [
         ["01", "Бесплатная первичная консультация", "Обсудим ситуацию, предварительно определим подходящие варианты и следующий шаг.", "До 20 минут"],
         ["02", "Аудит профиля", "Проверяем документы и доказательства, сопоставляем их с критериями и готовим письменную стратегию.", "UK Global Talent: €290 · 5 рабочих дней"],
@@ -114,8 +115,8 @@ const copy = {
   en: {
     hero: {
       eyebrow: "Samotsvet - end-to-end immigration and relocation",
-      title: "We manage your immigration preparation",
-      body: "We help professionals and entrepreneurs choose an immigration route for themselves and their families. We set the strategy and coordinate document preparation, specialist partners and the application process.",
+      title: "We find the grounds for refusal before you file",
+      body: "We prepare talent visas and the Digital Nomad Visa end to end: we test the case, assemble the evidence and manage the filing. If the case would not hold up, we tell you at the outset.",
       routes: "United Kingdom · United States · Spain · France",
       founder: "Nikita Samotsvetov",
       role: "Founder of Samotsvet",
@@ -168,6 +169,7 @@ const copy = {
       title: "We begin with a free consultation",
       intro: "After the conversation, we establish whether you need a document review, profile development or full support. Scope and fee are agreed before paid work begins.",
       link: "All services and scope boundaries",
+      auditLink: "What the Global Talent audit includes",
       items: [
         ["01", "Free initial consultation", "We discuss your circumstances, identify suitable options on a preliminary basis and explain the next step.", "Up to 20 minutes"],
         ["02", "Profile audit", "We review documents and evidence against the criteria and prepare a written strategy.", "UK Global Talent: €290 · 5 working days"],
@@ -267,7 +269,7 @@ export function HomePage({ locale = "ru" }: { locale?: Locale }) {
 
       <section className="section-shell section-block services-section" id="services">
         <Heading eyebrow={text.services.eyebrow} title={text.services.title} intro={text.services.intro} />
-        <div className="service-card-grid service-card-grid-four">{text.services.items.map(([number, title, body, meta]) => <article key={number}><span>{number}</span><h3>{title}</h3><p>{body}</p><strong>{meta}</strong></article>)}</div>
+        <div className="service-card-grid service-card-grid-four">{text.services.items.map(([number, title, body, meta]) => <article key={number}><span>{number}</span><h3>{title}</h3><p>{body}</p><strong>{meta}</strong>{number === "02" && <Link className="service-more" href={withTrailingSlash(`${base}/audit`)}>{text.services.auditLink} <span aria-hidden="true">→</span></Link>}</article>)}</div>
         <Link className="text-link" href={servicesPath}>{text.services.link} <span aria-hidden="true">↗</span></Link>
       </section>
 
