@@ -106,8 +106,8 @@ const copy = {
       read: "Читать разбор",
       items: [
         ["Испания · 24 декабря 2026", "Порог дохода DNV в 2027 году и расчет для семьи", "С 1 января основному заявителю нужен доход от €3\u00A0001 в месяц.", "/blog/spain-dnv-income-2027/"],
+        ["Великобритания · 24 декабря 2026", "ПМЖ для Skilled Worker через 10 лет, Global Talent по прежним срокам", "Что меняет HC 791 с 27 января и кому стоит посчитать оба срока.", "/blog/uk-hc-791-skilled-worker-ten-years/"],
         ["США · 27 августа 2026", "Суд отменил приостановку иммиграционных виз: что известно", "Решение окружного суда, практическое возобновление выдачи и вопросы перед консульским этапом EB-1A и NIW.", "/blog/us-immigrant-visa-issuance-pause-russia/"],
-        ["Великобритания · 6 марта 2026", "HC 1691: почему правила зависят от даты подачи", "Календарь вступления в силу ключевых положений.", "/blog/uk-hc-1691-dates/"],
       ],
     },
     closing: ["Обсудим Вашу ситуацию", "Оставьте короткую заявку на бесплатную первичную консультацию. Свяжемся с Вами в течение рабочего дня, чтобы согласовать время."],
@@ -207,8 +207,8 @@ const copy = {
       read: "Read the analysis",
       items: [
         ["Spain · 24 December 2026", "The 2027 DNV income threshold and family calculation", "From 1 January the principal applicant needs at least €3,001 a month.", "/blog/spain-dnv-income-2027/"],
+        ["United Kingdom · 24 December 2026", "Ten years to settlement for Skilled Workers, Global Talent unchanged", "What HC 791 changes from 27 January and who should calculate both timelines.", "/blog/uk-hc-791-skilled-worker-ten-years/"],
         ["United States · 27 August 2026", "Court vacates the immigrant-visa pause: what is known", "The district court ruling, practical resumption of issuance and questions before an EB-1A or NIW consular stage.", "/blog/us-immigrant-visa-issuance-pause-russia/"],
-        ["United Kingdom · 6 March 2026", "HC 1691: why the filing date determines which rules apply", "A timetable for the key changes.", "/blog/uk-hc-1691-dates/"],
       ],
     },
     closing: ["Let us discuss your circumstances", "Complete the short form to request a free initial consultation. We will contact you within one working day to arrange a time."],

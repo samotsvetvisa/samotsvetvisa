@@ -2,6 +2,27 @@ import type { Article } from "./articles";
 
 export const news2026: Article[] = [
   {
+    slug: "uk-hc-791-skilled-worker-ten-years",
+    tag: "Великобритания · Immigration Rules",
+    title: "HC 791: ПМЖ для Skilled Worker через 10 лет, Global Talent по прежним срокам",
+    description: "С 27 января 2027 года стандартный срок до ПМЖ для Skilled Worker вырастет до 10 лет. Для Global Talent остаются 3 или 5 лет.",
+    reading: "3 минуты",
+    published: "2026-12-24",
+    author: "Редакция Samotsvet",
+    lead: "10 декабря 2026 года Home Office опубликовал пакет HC 791. С 27 января 2027 года стандартный срок до ПМЖ (ILR) для Skilled Worker вырастет с 5 до 10 лет. Правила Global Talent пакет не меняет.",
+    relatedCountry: "uk",
+    sources: [
+      { label: "GOV.UK – Statement of Changes HC 791", href: "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026" },
+      { label: "GOV.UK – пояснительная записка к HC 791, пункты 5.2–5.14", href: "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible" },
+      { label: "GOV.UK – Appendix Global Talent, пункты GT 11.1–11.3", href: "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-global-talent" },
+    ],
+    sections: [
+      { title: "Кто сохраняет пять лет", paragraphs: ["Пятилетний путь остается у тех, кому спонсор платит не меньше £50\u00A0271 в год, и у части профессий в здравоохранении, образовании и уходе. У каждой группы есть дополнительные условия.", "Для тех, кто проходит по зарплате, это одна попытка: подать нужно в течение 28 дней после завершения пяти лет. Если пять лет закончатся в период разрешения, которое действует на 27 января 2027 года, подать можно до конца этого разрешения. После пропуска или отказа потребуются еще пять лет."], points: ["Подача до 26 января 2027 года включительно – прежние правила", "Подача с 27 января 2027 года – 10 лет как стандартный срок"] },
+      { title: "Что с Global Talent", paragraphs: ["Для эндорсмента Tech Nation по категории Exceptional Talent срок до ПМЖ остается 3 года, по категории Exceptional Promise – 5 лет.", "В этот срок можно засчитать время основного заявителя на Skilled Worker, Innovator Founder, Scale-up и нескольких других визах."] },
+      { title: "Взгляд Samotsvet", paragraphs: ["Если Вы работаете в Великобритании по Skilled Worker с зарплатой ниже £50\u00A0271, посчитайте оба срока: по новому правилу и по Global Talent. Для перехода нужен эндорсмент, поэтому начинать стоит с проверки доказательств.", "Home Office вводит Earned Settlement по частям. Правила для других маршрутов могут измениться, дат следующих этапов пока нет."] },
+    ],
+  },
+  {
     slug: "spain-dnv-income-2027",
     tag: "Испания · Digital Nomad Visa",
     title: "Digital Nomad Visa: порог дохода в 2027 году и расчет для семьи",
@@ -153,11 +174,12 @@ export const news2026: Article[] = [
   {
     slug: "uk-earned-settlement-proposal",
     tag: "Великобритания · Постоянное проживание",
-    title: "Десятилетний путь к ILR пока не стал действующим правилом",
-    description: "Что в модели Earned Settlement является предложением, а какие сроки действуют сейчас.",
+    title: "Earned Settlement: что предлагала консультация 2025 года",
+    description: "Что входило в модель Earned Settlement и чем предложение отличается от правил, принятых в декабре 2026 года.",
     reading: "4 минуты",
     published: "2025-11-21",
     author: "Никита Самоцветов",
+    update: { date: "2026-12-24", text: "10 декабря вышел пакет HC 791: с 27 января 2027 года стандартный срок до ПМЖ для Skilled Worker вырастет до 10 лет. Правила Global Talent и Innovator Founder он не меняет.", label: "Разбор HC 791", href: "/blog/uk-hc-791-skilled-worker-ten-years/" },
     lead: "Модель Earned Settlement была опубликована как консультационное предложение. Указанный в ней десятилетний базовый срок сам по себе не стал действующим правилом.",
     relatedCountry: "uk",
     sources: [
@@ -419,6 +441,7 @@ export const news2026: Article[] = [
     reading: "6 минут",
     published: "2026-08-12",
     author: "Никита Самоцветов",
+    update: { date: "2026-12-24", text: "С 27 января 2027 года десятилетний срок до ПМЖ в Великобритании становится правилом для Skilled Worker. Для Global Talent сроки прежние.", label: "Разбор HC 791", href: "/blog/uk-hc-791-skilled-worker-ten-years/" },
     lead: "У изменений 2026 года разные юридические статусы: часть норм уже действует, часть вступит позже, а британская десятилетняя модель остается предложением.",
     relatedCountry: "uk",
     sources: [
