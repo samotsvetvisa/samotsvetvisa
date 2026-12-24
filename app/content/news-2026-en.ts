@@ -93,6 +93,7 @@ export const news2026En: Article[] = [
     reading: "4 min read",
     published: "2026-08-28",
     author: "Samotsvet editorial team",
+    update: { date: "2026-12-24", text: "On 9 December the court ordered the State Department to take all reasonable steps to re-decide, by 19 March 2027, the cases refused solely because of this pause. The government's appeal is pending.", label: "CLINIC v. Rubio case page", href: "https://www.nilc.org/litigation/clinic-v-rubio/" },
     lead: "The Department of State has confirmed that, from 21 August 2026, the earlier pause on immigrant-visa issuance to nationals of 75 countries, including Russia, is no longer in effect.",
     relatedCountry: "usa",
     sources: [
@@ -114,6 +115,7 @@ export const news2026En: Article[] = [
     reading: "6 min read",
     published: "2026-08-27",
     author: "Nikita Samotsvetov",
+    update: { date: "2026-12-24", text: "On 9 December the court ordered the State Department to take all reasonable steps to re-decide, by 19 March 2027, the cases refused solely because of this pause. The government's appeal is pending.", label: "CLINIC v. Rubio case page", href: "https://www.nilc.org/litigation/clinic-v-rubio/" },
     lead: "On 21 January 2026, the US Department of State paused immigrant-visa issuance to Russian nationals. On 21 August, a federal district court in New York held the policy unlawful and vacated it. This was not a Supreme Court judgment, and practical implementation remained disputed on 26 August.",
     relatedCountry: "usa",
     sources: [
@@ -335,11 +337,12 @@ export const news2026En: Article[] = [
   {
     slug: "us-immigrant-worker-rulemaking",
     tag: "United States · Proposed rules",
-    title: "Future EB-1A and NIW rulemaking: the current position",
+    title: "The proposed EB-1A and NIW rule is withdrawn: what DHS had planned",
     description: "The status of the DHS project to modernise requirements for employment-based petitions.",
     reading: "4 min read",
     published: "2025-09-23",
     author: "Nikita Samotsvetov",
+    update: { date: "2026-12-24", text: "USCIS has withdrawn this project from the regulatory agenda; the entry appeared in the Federal Register on 14 August 2026. The existing EB-1A and NIW rules continue to apply.", label: "Federal Register, item 258", href: "https://www.govinfo.gov/content/pkg/FR-2026-08-14/pdf/2026-16605.pdf" },
     lead: "The federal regulatory agenda includes a Petition for Immigrant Worker Reforms project intended to clarify requirements for EB-1A, EB-2 NIW and other employment-based categories. Its Unified Agenda entry described planned rulemaking, not an operative rule.",
     relatedCountry: "usa",
     sources: [
