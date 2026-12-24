@@ -9,7 +9,7 @@ export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages = ["", "/about", "/assessment", "/compare", "/services", "/audit", "/global-talent-criteria", "/profile-development", "/blog", "/contacts", "/legal", "/privacy", "/consent"];
   const updatedInDecember = new Set(["", "/about", "/services", "/audit", "/global-talent-criteria", "/blog"]);
-  const staticModified = (path: string) => updatedInDecember.has(path) ? "2026-12-24" : "2026-08-27";
+  const staticModified = (path: string) => path === "/blog" ? "2026-12-25" : updatedInDecember.has(path) ? "2026-12-24" : "2026-08-27";
   const staticEntries = [
     ...staticPages.map((path) => ({ path, modified: staticModified(path) })),
     ...staticPages.map((path) => ({ path: path === "" ? "/en" : `/en${path}`, modified: staticModified(path) })),
@@ -19,8 +19,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...countries.map(({ slug }) => ({ path: `/en/countries/${slug}`, modified: "2026-08-19" })),
   ];
   const articleEntries = [
-    ...articles.map(({ slug, published, update }) => ({ path: `/blog/${slug}`, modified: update?.date ?? published })),
-    ...articlesEn.map(({ slug, published, update }) => ({ path: `/en/blog/${slug}`, modified: update?.date ?? published })),
+    ...articles.map(({ slug, published, prepared, update }) => ({ path: `/blog/${slug}`, modified: update?.date ?? prepared ?? published })),
+    ...articlesEn.map(({ slug, published, prepared, update }) => ({ path: `/en/blog/${slug}`, modified: update?.date ?? prepared ?? published })),
   ];
 
   return [...staticEntries, ...countryEntries, ...articleEntries].map(({ path, modified }) => ({

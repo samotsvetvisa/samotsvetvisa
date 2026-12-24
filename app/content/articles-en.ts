@@ -1,4 +1,5 @@
 import type { Article } from "./articles";
+import { eventArticlesEn } from "./events-en";
 import { news2026En } from "./news-2026-en";
 
 const evergreenArticlesEn: Article[] = [
@@ -302,5 +303,5 @@ const evergreenArticlesEn: Article[] = [
   },
 ];
 
-export const articlesEn: Article[] = [...news2026En, ...evergreenArticlesEn]
+export const articlesEn: Article[] = [...news2026En, ...eventArticlesEn, ...evergreenArticlesEn]
   .sort((left, right) => right.published.localeCompare(left.published));
