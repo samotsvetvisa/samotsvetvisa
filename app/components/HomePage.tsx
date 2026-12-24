@@ -14,9 +14,10 @@ const copy = {
   ru: {
     hero: {
       eyebrow: "Samotsvet - миграция и релокация под ключ",
-      title: "Возьмем на себя подготовку Вашей иммиграции",
-      body: "Помогаем специалистам и предпринимателям выбрать маршрут для себя и семьи. Определяем стратегию, организуем подготовку документов, работу профильных партнеров и сопровождение подачи.",
+      title: "Найдем причину отказа до подачи",
+      body: "Готовим визы талантов и Digital Nomad под ключ: проверяем кейс, собираем доказательства и ведем подачу. Если кейс не выдержит проверки, скажем об этом сразу.",
       routes: "Великобритания · США · Испания · Франция",
+      refund: "В случае отказа предусмотрен возврат",
       founder: "Никита Самоцветов",
       role: "Фаундер Samotsvet",
       education: "LLM, University of Leeds",
@@ -83,8 +84,8 @@ const copy = {
     ],
     guarantee: {
       eyebrow: "Гарантия работы",
-      title: "При отказе возвращаем второй платеж – 30% стоимости",
-      body: "После отказа готовим одну повторную подачу без оплаты нашей работы. Маршрут, состав проекта, стоимость и график платежей фиксируем в договоре до начала.",
+      title: "В случае отказа предусмотрен возврат",
+      body: "Полное сопровождение оплачивается в три этапа. При отказе возвращаем платеж за этап подачи, последний не выставляем и готовим одну повторную подачу без оплаты нашей работы. Условия закрепляем в договоре.",
       stages: [["40%", "При старте", "Стратегия и подготовка"], ["30%", "При подаче", "Возвращаем при отказе"], ["30%", "После одобрения", "Оплачивается по результату"]],
       link: "Полные условия работы",
     },
@@ -95,7 +96,7 @@ const copy = {
         ["Что входит в бесплатную консультацию?", "До 20 минут разговора о Вашей цели, исходной ситуации и следующем шаге. Аудит документов и письменная стратегия относятся к отдельной согласованной работе."],
         ["Нужно ли сначала покупать аудит профиля?", "Формат зависит от задачи. Если ситуация ясна и Вы готовы к подготовке, можно сразу обсудить сопровождение. Если нужен отдельный подробный разбор, согласуем аудит профиля."],
         ["Можно ли обратиться без публикаций и выступлений?", "Да. Проверяем проекты, измеримые результаты, лидерство, рекомендации и независимые подтверждения. При достаточной основе составляем план, который приводит реальные достижения к готовому доказательственному кейсу."],
-        ["Как работает гарантия при отказе?", "Возвращаем второй платеж – 30% стоимости сопровождения – и готовим одну повторную подачу без оплаты нашей работы. Государственные сборы и услуги партнеров оплачиваются отдельно. Точные условия фиксируются в договоре до начала работы."],
+        ["Как работает гарантия при отказе?", "Полное сопровождение оплачивается в три этапа: 40% при старте, 30% при подаче и 30% после одобрения. При отказе платеж за этап подачи возвращаем, последний не выставляем и готовим одну повторную подачу без оплаты нашей работы. Государственные сборы и услуги партнеров оплачиваются отдельно. Точные условия фиксируются в договоре до начала работы."],
       ],
     },
     articles: {
@@ -114,9 +115,10 @@ const copy = {
   en: {
     hero: {
       eyebrow: "Samotsvet - end-to-end immigration and relocation",
-      title: "We manage your immigration preparation",
-      body: "We help professionals and entrepreneurs choose an immigration route for themselves and their families. We set the strategy and coordinate document preparation, specialist partners and the application process.",
+      title: "We find the grounds for refusal before you file",
+      body: "We prepare talent visas and the Digital Nomad Visa end to end: we test the case, assemble the evidence and manage the filing. If the case would not hold up, we tell you at the outset.",
       routes: "United Kingdom · United States · Spain · France",
+      refund: "A refund applies if the application is refused",
       founder: "Nikita Samotsvetov",
       role: "Founder of Samotsvet",
       education: "LLM, University of Leeds",
@@ -183,8 +185,8 @@ const copy = {
     ],
     guarantee: {
       eyebrow: "Our work guarantee",
-      title: "If an application is refused, we refund the second payment – 30% of the fee",
-      body: "After a refusal we prepare one repeat filing without charging for our work. The route, scope, fee and payment schedule are recorded in the agreement before work begins.",
+      title: "A refund applies if the application is refused",
+      body: "Full support is paid in three stages. After a refusal we return the filing-stage payment, do not invoice the final one and prepare one repeat filing without charging for our work. The terms are set out in the agreement.",
       stages: [["40%", "At the start", "Strategy and preparation"], ["30%", "At filing", "Refunded after a refusal"], ["30%", "After approval", "Paid on the outcome"]],
       link: "Full working terms",
     },
@@ -195,7 +197,7 @@ const copy = {
         ["What does the free consultation include?", "A conversation of up to 20 minutes about your objective, circumstances and the next step. A document audit and a written strategy are separate services, agreed in advance."],
         ["Do I need to buy a profile audit first?", "The format depends on your needs. If your circumstances are clear and you are ready to proceed, we can discuss application support directly. If a separate detailed review is needed, we will agree a profile audit."],
         ["Can I approach you without publications or speaking experience?", "Yes. We examine projects, measurable results, leadership, references and independent evidence. Where the foundation is sufficient, we build a plan that turns genuine achievements into a filing-ready evidential case."],
-        ["How does the guarantee work after a refusal?", "We refund the second payment, which is 30% of the full-support fee, and prepare one repeat filing without charging for our work. Government fees and partner services are paid separately. The exact terms are recorded in the agreement before work begins."],
+        ["How does the guarantee work after a refusal?", "Full support is paid in three stages: 40% at the start, 30% at filing and 30% after approval. After a refusal we return the filing-stage payment, do not invoice the final one and prepare one repeat filing without charging for our work. Government fees and partner services are paid separately. The exact terms are recorded in the agreement before work begins."],
       ],
     },
     articles: {
@@ -234,6 +236,7 @@ export function HomePage({ locale = "ru" }: { locale?: Locale }) {
           <h1>{text.hero.title}</h1>
           <p className="hero-lede">{text.hero.body}</p>
           <p className="hero-routes">{text.hero.routes}</p>
+          <a className="hero-refund" href="#guarantee">{text.hero.refund} <span aria-hidden="true">→</span></a>
           <Link className="hero-founder" href={aboutPath}>
             <img src="/nikita-founder-white-v3.webp" alt={isEnglish ? "Nikita Samotsvetov, founder of Samotsvet" : "Никита Самоцветов, фаундер Samotsvet"} width="1149" height="1368" />
             <span><strong>{text.hero.founder}</strong><small>{text.hero.role}<br />{text.hero.education}</small></span>
