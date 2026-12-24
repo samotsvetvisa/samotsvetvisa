@@ -2,6 +2,27 @@ import type { Article } from "./articles";
 
 export const news2026En: Article[] = [
   {
+    slug: "uk-hc-791-skilled-worker-ten-years",
+    tag: "United Kingdom · Immigration Rules",
+    title: "HC 791: ten years to settlement for Skilled Workers, Global Talent unchanged",
+    description: "From 27 January 2027 the standard Skilled Worker settlement period rises to ten years. Global Talent stays at three or five.",
+    reading: "3 min read",
+    published: "2026-12-24",
+    author: "Samotsvet editorial team",
+    lead: "The Home Office published HC 791 on 10 December 2026. From 27 January 2027 the standard qualifying period for Skilled Worker settlement (ILR) rises from five to ten years. The package does not change the Global Talent rules.",
+    relatedCountry: "uk",
+    sources: [
+      { label: "GOV.UK – Statement of Changes HC 791", href: "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026" },
+      { label: "GOV.UK – Explanatory Memorandum to HC 791, paragraphs 5.2–5.14", href: "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible" },
+      { label: "GOV.UK – Appendix Global Talent, paragraphs GT 11.1–11.3", href: "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-global-talent" },
+    ],
+    sections: [
+      { title: "Who keeps the five-year route", paragraphs: ["The five-year route remains for workers whose sponsor pays at least £50,271 a year and for certain health, education and care occupations. Each group has further conditions.", "For those relying on salary it is a single opportunity: the application is due within 28 days of completing five years. Where the five years end during a permission held on 27 January 2027, the application can be made until that permission expires. After a missed window or a refusal, a further five years are needed."], points: ["Applications made up to and including 26 January 2027 – the previous rules", "Applications made from 27 January 2027 – ten years as the standard period"] },
+      { title: "What happens to Global Talent", paragraphs: ["For a Tech Nation endorsement, settlement remains possible after three years under Exceptional Talent and after five years under Exceptional Promise.", "Time as a main applicant on Skilled Worker, Innovator Founder, Scale-up and several other visas can count towards that period."] },
+      { title: "Samotsvet's view", paragraphs: ["If you work in the UK as a Skilled Worker on a salary below £50,271, calculate both timelines: the new rule and Global Talent. Switching requires an endorsement, so an evidence review is the sensible first step.", "The Home Office is introducing Earned Settlement in phases. Rules for other routes may change, and no dates have been given for the next stages."] },
+    ],
+  },
+  {
     slug: "spain-dnv-income-2027",
     tag: "Spain · Digital Nomad Visa",
     title: "Digital Nomad Visa: the 2027 income threshold and family calculation",
@@ -153,11 +174,12 @@ export const news2026En: Article[] = [
   {
     slug: "uk-earned-settlement-proposal",
     tag: "United Kingdom · Settlement",
-    title: "The ten-year route to settlement has not yet become an operative rule",
-    description: "Which elements of Earned Settlement remain proposals and which settlement periods currently apply.",
+    title: "Earned Settlement: what the 2025 consultation proposed",
+    description: "What the Earned Settlement model contained and how the proposal differs from the rules adopted in December 2026.",
     reading: "4 min read",
     published: "2025-11-21",
     author: "Nikita Samotsvetov",
+    update: { date: "2026-12-24", text: "HC 791, published on 10 December, raises the standard Skilled Worker settlement period to ten years from 27 January 2027. It does not change the Global Talent or Innovator Founder rules.", label: "HC 791 explained", href: "/en/blog/uk-hc-791-skilled-worker-ten-years/" },
     lead: "Earned Settlement was published as a consultation model. Its proposed ten-year baseline did not itself become an operative rule.",
     relatedCountry: "uk",
     sources: [
@@ -419,6 +441,7 @@ export const news2026En: Article[] = [
     reading: "6 min read",
     published: "2026-08-12",
     author: "Nikita Samotsvetov",
+    update: { date: "2026-12-24", text: "From 27 January 2027 the ten-year settlement period becomes the rule for UK Skilled Workers. Global Talent periods stay the same.", label: "HC 791 explained", href: "/en/blog/uk-hc-791-skilled-worker-ten-years/" },
     lead: "The 2026 changes have different legal statuses: some are already in force, some take effect later, and the UK's ten-year model remains a proposal.",
     relatedCountry: "uk",
     sources: [
