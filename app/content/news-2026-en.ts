@@ -2,6 +2,31 @@ import type { Article } from "./articles";
 
 export const news2026En: Article[] = [
   {
+    slug: "spain-dnv-schengen-other-country",
+    tag: "Spain · Digital Nomad Visa",
+    title: "Spain is refusing nomads who entered on another country’s Schengen visa",
+    description: "In December 2026 UGE refused an applicant who had entered on another Schengen country’s visa. What the decision says, what the law says and how to prepare.",
+    reading: "4 min read",
+    published: "2026-12-25",
+    author: "Nikita Samotsvetov",
+    lead: "Someone enters the Schengen area on one country’s visa, flies to Spain and applies for residence as a digital nomad. Many people have filed this way. In December 2026 the Spanish authority UGE called such an entry a way around the law and refused. The law itself has not changed, so here is where the risk now sits and what to check before you file.",
+    relatedCountry: "spain",
+    sources: [
+      { label: "BOE – Ley 14/2013, articles 74 quater and 74 quinquies", href: "https://www.boe.es/buscar/act.php?id=BOE-A-2013-10074" },
+      { label: "EUR-Lex – EU Visa Code, article 5", href: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02009R0810-20200202" },
+      { label: "Máchelin Díaz, lawyer – analysis of the UGE decision, December 2026", href: "https://machelindiaz.com/teletrabajo-internacional-denegado-fraude-de-ley-visado-schengen/" },
+      { label: "España Abogados – grounds for refusal", href: "https://espanaabogados.com/servicios/nomada-digital/" },
+    ],
+    sections: [
+      { title: "What the decision says", paragraphs: ["Madrid lawyer Máchelin Díaz published the decision without personal details. The application was filed in November 2026 by a person holding a short-stay C visa from another country. UGE reasoned that the issuing country was not the main destination: the applicant was travelling to live in Spain and work remotely.", "The authority relied on article 5 of the EU Visa Code, under which you apply to the country of your main stay, and on article 74 quater of Ley 14/2013 on the remote work visa. It concluded that the procedure had been bypassed, which Spanish law calls fraude de ley.", "The same decision has a second ground: doubts about the authenticity of documents. This single case therefore cannot show that the visa alone would have been enough for a refusal."] },
+      { title: "What the law says", paragraphs: ["Article 74 quinquies of Ley 14/2013 lets people apply when they are in Spain lawfully. It does not mention the country that issued the visa. On 25 December 2026 the text of the article was unchanged.", "The lawyer found no court ruling that settles the question. Another Spanish firm, España Abogados, gives the same warning: UGE treats entry on a third country’s visa as a sign of abuse.", "In open applicant chats in December, one person described a refusal based only on a German visa and another an approval with a Greek one. We have not seen the decisions themselves, and there are no statistics.", "Consultants also write about plans to accept nomad applications through consulates alone. As of 25 December we have found no official document to that effect."] },
+      { title: "Where the risk is higher", paragraphs: ["The authority is looking for the real purpose of the trip. Tickets and dates show how it reasons."], points: ["One country issued the visa, and the ticket is straight to Spain or for the next morning", "There is no overnight stay in the country that issued the visa", "Documents contain dates or changes that do not match the registers"] },
+      { title: "What to do before you file", paragraphs: ["Start by comparing the two routes. A visa from a Spanish consulate lasts up to one year and avoids the question of your country of entry. Filing from Spain gives a permit of up to three years, but you now need to explain how you arrived."], points: ["Travelling on a Schengen visa: apply for a Spanish one. Another country’s visa fits when the main part of the trip takes place there", "Keep tickets, boarding passes, bookings and receipts: they tell the story of your trip", "Check certificates against the registers and never alter them yourself", "Work out your income against the 2027 threshold"] },
+      { title: "If you have already been refused", paragraphs: ["You have one month to file an administrative appeal (recurso de alzada), counted from the day after notification. After that, the remaining route is the courts. A Spanish lawyer prepares the appeal; your part is to gather the facts."], points: ["Write down the notification date and the last day for the appeal", "List the grounds one by one: entry, documents, income", "If the decision questions your documents, deal with that point first", "Do not file the same application again while the reason still stands"] },
+      { title: "The Samotsvet view", paragraphs: ["One decision does not change the law, but it shows what is being checked now. If your trip is still ahead, the consulate is the calmer route. If you are already in Spain, check your itinerary as carefully as your income."] },
+    ],
+  },
+  {
     slug: "tech-nation-refusal-next-steps",
     tag: "United Kingdom · Global Talent",
     title: "Refused by Tech Nation: endorsement review or new application",
@@ -70,6 +95,7 @@ export const news2026En: Article[] = [
     published: "2026-12-24",
     author: "Nikita Samotsvetov",
     lead: "From 1 January 2027, Spain's minimum wage (SMI) is €1,286 a month across 14 payments, or €18,004 a year. The Digital Nomad Visa income requirement is based on it, so the threshold rises for the applicant and the family.",
+    update: { date: "2026-12-25", text: "Work out your own income and family size in euros, roubles or dollars.", label: "Open the calculator", href: "/en/spain-dnv-calculator/" },
     relatedCountry: "spain",
     sources: [
       { label: "BOE – Royal Decree 1013/2026", href: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24189" },
