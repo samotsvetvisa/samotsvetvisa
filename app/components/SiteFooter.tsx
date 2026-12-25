@@ -28,6 +28,7 @@ export function SiteFooter({ locale = "ru" }: { locale?: "ru" | "en" }) {
           <Link href={withTrailingSlash(`${base}/blog`)}>{isEnglish ? "Insights" : "Блог"}</Link>
           <ConsultationLink locale={locale} location="footer_navigation">{isEnglish ? "Free consultation" : "Бесплатная консультация"}</ConsultationLink>
           <Link href={withTrailingSlash(`${base}/audit`)}>{isEnglish ? "Global Talent case audit" : "Аудит кейса Global Talent"}</Link>
+          <Link href={withTrailingSlash(`${base}/spain-dnv-calculator`)}>{isEnglish ? "Spain nomad visa calculator" : "Калькулятор визы кочевника"}</Link>
           <Link href={withTrailingSlash(`${base}/profile-development`)}>{isEnglish ? "Profile development" : "Усиление профиля"}</Link>
           <Link href={withTrailingSlash(`${base}/contacts`)}>{isEnglish ? "Contact and company details" : "Контакты и реквизиты"}</Link>
           <Link href={withTrailingSlash(`${base}/privacy`)}>{isEnglish ? "Privacy and personal data" : "Конфиденциальность и персональные данные"}</Link>

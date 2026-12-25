@@ -7,9 +7,9 @@ import { SITE_URL, withTrailingSlash } from "./site";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticPages = ["", "/about", "/assessment", "/compare", "/services", "/audit", "/global-talent-criteria", "/profile-development", "/blog", "/contacts", "/legal", "/privacy", "/consent"];
+  const staticPages = ["", "/about", "/assessment", "/compare", "/services", "/audit", "/spain-dnv-calculator", "/global-talent-criteria", "/profile-development", "/blog", "/contacts", "/legal", "/privacy", "/consent"];
   const updatedInDecember = new Set(["", "/about", "/services", "/audit", "/global-talent-criteria", "/blog"]);
-  const staticModified = (path: string) => path === "/blog" ? "2026-12-25" : updatedInDecember.has(path) ? "2026-12-24" : "2026-08-27";
+  const staticModified = (path: string) => path === "/blog" || path === "/spain-dnv-calculator" ? "2026-12-25" : updatedInDecember.has(path) ? "2026-12-24" : "2026-08-27";
   const staticEntries = [
     ...staticPages.map((path) => ({ path, modified: staticModified(path) })),
     ...staticPages.map((path) => ({ path: path === "" ? "/en" : `/en${path}`, modified: staticModified(path) })),

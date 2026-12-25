@@ -49,7 +49,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     url: SITE_URL,
     logo: `${SITE_URL}/samotsvet-logo.svg`,
     email: CONTACT_EMAIL,
-    sameAs: [TELEGRAM_URL],
+    sameAs: [TELEGRAM_URL, "https://www.youtube.com/@samotsvetvisa", "https://www.threads.com/@samotsvetvisa", "https://www.instagram.com/samotsvetvisa/"],
     founder: { "@id": `${SITE_URL}/about/#nikita` },
     description: "Агентство полного цикла: стратегия, усиление профиля, доказательства, партнеры и сопровождение подачи.",
   };
