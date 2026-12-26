@@ -1016,3 +1016,45 @@ button, input, textarea, select { font: inherit; }
 .dnv-links { display: flex; flex-wrap: wrap; gap: 14px 34px; margin: 28px 0 0; }
 @media (max-width: 900px) { .dnv-calc { grid-template-columns: minmax(0,1fr); } .dnv-calc-form, .dnv-calc-result { padding: 30px 22px 32px; } }
 @media (max-width: 600px) { .dnv-calc-row { grid-template-columns: minmax(0,1fr); } .dnv-calc-result dd { font-size: 27px; } .dnv-table .audit-sheet-table td { font-size: 15px; } }
+
+.gt-check { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,.9fr); border: 1px solid var(--line); background: #fff; box-shadow: 0 24px 60px rgba(16,36,62,.08); }
+.gt-check-form { padding: 20px 42px 34px; }
+.gt-check-form fieldset { margin: 0; padding: 26px 0 24px; border: 0; border-bottom: 1px solid var(--line); }
+.gt-check-form fieldset:last-child { border-bottom: 0; }
+.gt-check-form legend { float: left; width: 100%; margin: 0 0 12px; padding: 0 0 0 38px; position: relative; font-size: 18px; font-weight: 650; line-height: 1.4; }
+.gt-check-form legend span { position: absolute; left: 0; top: 0; color: var(--gold-dark); font-family: var(--serif); font-weight: 400; }
+.gt-check-form label { clear: both; display: flex; gap: 14px; align-items: flex-start; min-height: 44px; margin-left: 26px; padding: 10px 12px; font-size: 16px; line-height: 1.45; cursor: pointer; }
+.gt-check-form label:hover { background: var(--paper); }
+.gt-check-form label:has(input:checked) { background: #f6efe1; }
+.gt-check-form input { flex: none; width: 18px; height: 18px; margin: 3px 0 0; accent-color: var(--navy); }
+.gt-check-form input:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.gt-check-result { background: var(--navy); color: #fff; }
+.gt-check-sticky { position: sticky; top: 96px; padding: 42px 42px 44px; }
+.gt-check-progress { margin: 0 0 10px; color: var(--pale); font-size: 14px; }
+.gt-check-line { height: 4px; margin: 0 0 30px; background: rgba(255,255,255,.16); }
+.gt-check-line i { display: block; height: 100%; background: var(--gold); transition: width .25s ease; }
+.gt-check-result h2 { margin: 0 0 16px; font-family: var(--serif); font-size: clamp(28px,2.9vw,40px); font-weight: 400; letter-spacing: -.02em; line-height: 1.12; }
+.gt-check-result p:not(.gt-check-progress) { margin: 0; color: #d9e0e8; font-size: 16px; line-height: 1.6; }
+.gt-check-result h3 { margin: 26px 0 10px; font-size: 15px; font-weight: 650; }
+.gt-check-result ol { margin: 0; padding-left: 22px; list-style: decimal; }
+.gt-check-result ol li { margin: 0 0 8px; padding-left: 4px; font-size: 16px; line-height: 1.5; }
+.gt-check-result ol li::marker { color: #e0bd74; }
+.gt-check-result ul { margin: 0; padding: 0; list-style: none; }
+.gt-check-result ul li { display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-top: 1px solid rgba(255,255,255,.16); font-size: 15px; }
+.gt-check-result ul strong { font-weight: 500; }
+.gt-check-result ul small { flex: none; color: var(--pale); font-size: 14px; }
+.gt-check-actions { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: center; margin: 28px 0 22px; }
+.gt-check-actions .button { border-color: rgba(255,255,255,.45); color: #fff; cursor: pointer; }
+.gt-check-actions .button:hover { border-color: #fff; }
+.gt-check-reset { min-height: 44px; padding: 0; border: 0; background: none; color: var(--pale); font: inherit; font-size: 15px; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.gt-check-result .text-link { color: #fff; }
+.gt-reasons table { width: 100%; border-collapse: collapse; }
+.gt-reasons caption { padding: 0 0 14px; color: var(--grey); font-size: 15px; text-align: left; }
+.gt-reasons th { width: 44%; padding: 11px 24px 11px 0; font-size: 17px; font-weight: 500; line-height: 1.35; text-align: left; }
+.gt-reasons td { padding: 11px 0; }
+.gt-reasons td span { display: inline-block; height: 18px; max-width: calc(100% - 44px); background: var(--navy); vertical-align: middle; }
+.gt-reasons tr:nth-child(-n+2) td span { background: var(--gold); }
+.gt-reasons td b { margin-left: 12px; font-size: 17px; font-weight: 650; vertical-align: middle; }
+.gt-reasons-note { max-width: 760px; margin: 30px 0 0; color: var(--grey); font-size: 15px; line-height: 1.65; }
+@media (max-width: 900px) { .gt-check { grid-template-columns: minmax(0,1fr); } .gt-check-form { padding: 8px 20px 20px; } .gt-check-form label { margin-left: 0; padding: 10px 8px; } .gt-check-sticky { position: static; padding: 32px 22px 36px; } }
+@media (max-width: 600px) { .gt-check-form legend { padding-left: 30px; font-size: 17px; } .gt-reasons th { width: 52%; padding-right: 14px; font-size: 15px; } .gt-reasons td span { height: 14px; } }
