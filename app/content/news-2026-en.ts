@@ -34,7 +34,7 @@ export const news2026En: Article[] = [
     reading: "5 min read",
     published: "2026-12-24",
     author: "Nikita Samotsvetov",
-    update: { date: "2026-12-27", text: "51 refusals are now sorted by reason. Use them to test your own documents in three minutes.", label: "Open the check", href: "/en/global-talent-check/" },
+    update: { date: "2026-12-26", text: "51 refusals are now sorted by reason. Use them to test your own documents in three minutes.", label: "Open the check", href: "/en/global-talent-check/" },
     lead: "You have 28 days to ask for an endorsement review, and new evidence cannot be added to it. So start by working out what happened: the panel misread your documents, or the evidence fell short.",
     relatedCountry: "uk",
     sources: [
