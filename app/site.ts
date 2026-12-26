@@ -65,6 +65,7 @@ type PageMetadataOptions = {
   type?: "website" | "article";
   locale?: "ru" | "en";
   hasAlternate?: boolean;
+  image?: string;
 };
 
 export function pageMetadata({
@@ -74,6 +75,7 @@ export function pageMetadata({
   type = "website",
   locale = "ru",
   hasAlternate = true,
+  image = OG_IMAGE,
 }: PageMetadataOptions): Metadata {
   const socialTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
   const isEnglish = locale === "en";
@@ -88,7 +90,7 @@ export function pageMetadata({
         type: "article" as const,
         locale: isEnglish ? "en_GB" : "ru_RU",
         siteName: SITE_NAME,
-        images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: socialTitle }],
+        images: [{ url: image, width: 1200, height: 630, alt: socialTitle }],
       }
     : {
         title: socialTitle,
@@ -97,7 +99,7 @@ export function pageMetadata({
         type: "website" as const,
         locale: isEnglish ? "en_GB" : "ru_RU",
         siteName: SITE_NAME,
-        images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: socialTitle }],
+        images: [{ url: image, width: 1200, height: 630, alt: socialTitle }],
       };
 
   return {
@@ -111,7 +113,7 @@ export function pageMetadata({
       card: "summary_large_image",
       title: socialTitle,
       description,
-      images: [OG_IMAGE],
+      images: [image],
     },
   };
 }
