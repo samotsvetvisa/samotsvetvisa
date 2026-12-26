@@ -40,6 +40,7 @@ const copy = {
     checkEyebrow: "Самопроверка",
     checkTitle: "Семь вопросов к каждому документу",
     checkIntro: "Напишите ответ рядом с каждым документом. Где ответить нечего, там слабое место.",
+    checkOnline: "Найти слабое место за три минуты",
     checkLink: "Проверить кейс с нами: €290, 5 рабочих дней",
     methodTitle: "Как мы применяем карту",
     method: [
@@ -86,6 +87,7 @@ const copy = {
     checkEyebrow: "Self-check",
     checkTitle: "Seven questions for every document",
     checkIntro: "Write an answer next to each document. Where there is nothing to write, you have found a weak point.",
+    checkOnline: "Find the weak point in three minutes",
     checkLink: "Have us test the case: €290, 5 working days",
     methodTitle: "How we use the map",
     method: [
@@ -123,7 +125,7 @@ export function GlobalTalentCriteriaPage({ locale = "ru" }: { locale?: Locale })
       <section className="section-shell criteria-section"><h2>{text.startTitle}</h2><div className="criteria-start-grid">{text.start.map(([title, body]) => <article key={title}><h3>{title}</h3><p>{body}</p></article>)}</div></section>
       <section className="criteria-band"><div className="section-shell criteria-section"><div className="section-heading"><div><p className="eyebrow eyebrow-light">{en ? "Evidence map" : "Карта доказательств"}</p><h2>{text.mapTitle}</h2></div><p>{text.mapIntro}</p></div><div className="legal-table-wrap"><table className="legal-table criteria-table"><thead><tr>{text.headers.map(header => <th key={header}>{header}</th>)}</tr></thead><tbody>{text.rows.map(row => <tr key={row[0]}>{row.map(cell => <td key={cell}>{cell}</td>)}</tr>)}</tbody></table></div></div></section>
       <section className="section-shell criteria-section"><h2>{text.docsTitle}</h2><div className="criteria-docs">{text.docs.map(([title, body], index) => <article key={title}><span>{String(index + 1).padStart(2, "0")}</span><div><h3>{title}</h3><p>{body}</p></div></article>)}</div></section>
-      <section className="section-shell criteria-section criteria-check"><div className="section-heading"><div><p className="eyebrow">{text.checkEyebrow}</p><h2>{text.checkTitle}</h2></div><p>{text.checkIntro}</p></div><ol>{documentQuestions[locale].map(([question, weakness]) => <li key={question}><h3>{question}</h3><p>{weakness}</p></li>)}</ol><Link className="text-link" href={`${base}/audit/`}>{text.checkLink} <span aria-hidden="true">→</span></Link></section>
+      <section className="section-shell criteria-section criteria-check"><div className="section-heading"><div><p className="eyebrow">{text.checkEyebrow}</p><h2>{text.checkTitle}</h2></div><p>{text.checkIntro}</p></div><ol>{documentQuestions[locale].map(([question, weakness]) => <li key={question}><h3>{question}</h3><p>{weakness}</p></li>)}</ol><p className="dnv-links"><Link className="text-link" href={`${base}/global-talent-check/`}>{text.checkOnline} <span aria-hidden="true">→</span></Link><Link className="text-link" href={`${base}/audit/`}>{text.checkLink} <span aria-hidden="true">→</span></Link></p></section>
       <section className="section-shell section-block compact-process criteria-process"><p className="eyebrow">{en ? "Working method" : "Методика работы"}</p><h2>{text.methodTitle}</h2><ol>{text.method.map(([number, title, body]) => <li key={number}><span>{number}</span><div><h3>{title}</h3><p>{body}</p></div></li>)}</ol></section>
       <section className="section-shell sources-block criteria-sources"><div><p className="eyebrow">{en ? "Primary sources" : "Первоисточники"}</p><h2>{text.sourceTitle}</h2><p>{text.sourceNote}</p></div><div>{sources.map(([label, href]) => <a href={href} target="_blank" rel="noreferrer" key={href}>{label} <span>↗</span></a>)}</div></section>
       <section className="section-shell closing-cta"><div><p className="eyebrow eyebrow-light">{en ? "Your profile" : "Ваш профиль"}</p><h2>{text.ctaTitle}</h2></div><div><p>{text.ctaBody}</p><ConsultationLink className="button button-gold" locale={locale} country="uk" program="global-talent" location="criteria_final">{text.cta}</ConsultationLink></div></section>
